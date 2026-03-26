@@ -62,8 +62,8 @@ export default function Workspace({ panels, sectionContent, onPanelMove, onPanel
           onResizeStop={(_, __, ref, ___, pos) => {
             onPanelResize(panel.sectionId, ref.offsetWidth, ref.offsetHeight, pos.x, pos.y);
           }}
-          minWidth={280}
-          minHeight={150}
+          minWidth={200}
+          minHeight={40}
           dragHandleClassName="workspace-panel-handle"
           bounds="parent"
           disableDragging={panel.pinned}
@@ -88,13 +88,13 @@ export default function Workspace({ panels, sectionContent, onPanelMove, onPanel
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
-                px: 1.5,
-                py: 0.25,
+                px: 1,
+                py: 0,
                 bgcolor: panel.pinned ? 'primary.main' : 'action.hover',
                 color: panel.pinned ? 'primary.contrastText' : 'text.primary',
                 cursor: panel.pinned ? 'default' : 'grab',
                 userSelect: 'none',
-                minHeight: 28,
+                minHeight: 24,
                 borderBottom: 1,
                 borderColor: 'divider',
               }}
@@ -116,7 +116,7 @@ export default function Workspace({ panels, sectionContent, onPanelMove, onPanel
                 </IconButton>
               </Box>
             </Box>
-            <Box sx={{ flex: 1, overflow: 'auto', p: 1.5 }}>
+            <Box sx={{ flex: 1, overflow: 'auto', p: 0.75 }}>
               {sectionContent(panel.sectionId)}
             </Box>
           </Paper>

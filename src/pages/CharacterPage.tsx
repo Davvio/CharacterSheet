@@ -49,8 +49,8 @@ export default function CharacterPage() {
       title: 'Character Stats',
       x: 0,
       y: 0,
-      width: 800,
-      height: 70,
+      width: 700,
+      height: 80,
       pinned: false,
     },
   ]);

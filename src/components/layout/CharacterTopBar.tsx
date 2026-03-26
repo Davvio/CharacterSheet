@@ -32,9 +32,9 @@ export default function CharacterTopBar() {
         display: 'flex',
         flexWrap: 'wrap',
         alignItems: 'center',
-        gap: 1,
-        p: 1,
-        rowGap: 0.5,
+        gap: 0.75,
+        p: 0.5,
+        rowGap: 0.25,
       }}
     >
       {/* Name */}
