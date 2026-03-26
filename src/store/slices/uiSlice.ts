@@ -1,5 +1,4 @@
 import type { StateCreator } from 'zustand';
-import type { PanelState } from '../../types/character';
 import type { AppState } from '../store';
 
 export interface UiActions {

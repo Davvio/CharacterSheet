@@ -7,7 +7,7 @@ import { Delete as DeleteIcon, Add as AddIcon } from '@mui/icons-material';
 import { useState } from 'react';
 import { useAppStore } from '../../store/store';
 import { getCarryingCapacity, getTotalWeight } from '../../utils/calculations';
-import type { InventoryItem, ItemType } from '../../types/character';
+import type { ItemType } from '../../types/character';
 import { generateId } from '../../utils/defaults';
 
 export default function InventorySection() {

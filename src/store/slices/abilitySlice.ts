@@ -23,7 +23,7 @@ export const createAbilitySlice: StateCreator<AppState, [], [], AbilityActions> 
   },
 
   setProficiencyBonusOverride: (override) => {
-    updateActiveCharacter(set, get, (char) => ({
+    updateActiveCharacter(set, get, () => ({
       proficiencyBonusOverride: override,
     }));
   },

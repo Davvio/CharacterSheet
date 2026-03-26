@@ -58,7 +58,7 @@ describe('Character Management', () => {
 
   it('sets active character', () => {
     const id1 = useAppStore.getState().createCharacter();
-    const id2 = useAppStore.getState().createCharacter();
+    useAppStore.getState().createCharacter();
     useAppStore.getState().setActiveCharacter(id1);
     expect(useAppStore.getState().activeCharacterId).toBe(id1);
   });

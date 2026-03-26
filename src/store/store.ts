@@ -60,7 +60,7 @@ export const useAppStore = create<AppState>()(
       partialize: (state) => ({
         characters: state.characters,
         activeCharacterId: state.activeCharacterId,
-      }),
+      } as unknown as AppState),
     },
   ),
 );

@@ -1,5 +1,5 @@
 import { useRef } from 'react';
-import { Box, Typography, Button, Card, CardContent, CardActionArea, Grid, Chip } from '@mui/material';
+import { Box, Typography, Button, Card, CardContent, CardActionArea, Grid } from '@mui/material';
 import { Download as DownloadIcon, Upload as UploadIcon, Check as CheckIcon } from '@mui/icons-material';
 import { useAppStore } from '../store/store';
 import { useThemeSwitch } from '../theme/ThemeContext';

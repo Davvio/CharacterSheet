@@ -4,7 +4,7 @@ import { Hotel as RestIcon, Share as ShareIcon } from '@mui/icons-material';
 import CharacterHeader from './CharacterHeader';
 import DashboardCard from './DashboardCard';
 import { useAppStore } from '../../store/store';
-import { getModifier, getProficiencyBonus, getArmorClass } from '../../utils/calculations';
+import { getProficiencyBonus, getArmorClass } from '../../utils/calculations';
 import IdentitySection from '../sections/IdentitySection';
 import AbilityScoresSection from '../sections/AbilityScoresSection';
 import CombatSection from '../sections/CombatSection';
