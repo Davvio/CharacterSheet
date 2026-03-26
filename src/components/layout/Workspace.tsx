@@ -1,5 +1,5 @@
 import { Box, Typography, Paper, IconButton } from '@mui/material';
-import { Close as CloseIcon } from '@mui/icons-material';
+import { Close as CloseIcon, PushPin as PinIcon, PushPinOutlined as UnpinIcon } from '@mui/icons-material';
 import { Rnd } from 'react-rnd';
 import type { ReactNode } from 'react';
 
@@ -10,6 +10,7 @@ export interface WorkspacePanel {
   y: number;
   width: number;
   height: number;
+  pinned: boolean;
 }
 
 interface WorkspaceProps {
@@ -18,10 +19,11 @@ interface WorkspaceProps {
   onPanelMove: (sectionId: string, x: number, y: number) => void;
   onPanelResize: (sectionId: string, width: number, height: number, x: number, y: number) => void;
   onPanelClose: (sectionId: string) => void;
+  onPanelTogglePin: (sectionId: string) => void;
   onDrop: (sectionId: string, x: number, y: number) => void;
 }
 
-export default function Workspace({ panels, sectionContent, onPanelMove, onPanelResize, onPanelClose, onDrop }: WorkspaceProps) {
+export default function Workspace({ panels, sectionContent, onPanelMove, onPanelResize, onPanelClose, onPanelTogglePin, onDrop }: WorkspaceProps) {
   const handleDragOver = (e: React.DragEvent) => {
     e.preventDefault();
     e.dataTransfer.dropEffect = 'move';
@@ -41,27 +43,12 @@ export default function Workspace({ panels, sectionContent, onPanelMove, onPanel
     <Box
       onDragOver={handleDragOver}
       onDrop={handleDrop}
-      sx={{
-        flex: 1,
-        position: 'relative',
-        overflow: 'hidden',
-        minHeight: 0,
-      }}
+      sx={{ flex: 1, position: 'relative', overflow: 'hidden', minHeight: 0 }}
     >
       {panels.length === 0 && (
-        <Box
-          sx={{
-            position: 'absolute',
-            inset: 0,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            opacity: 0.15,
-            pointerEvents: 'none',
-          }}
-        >
-          <Typography variant="h5" sx={{ textAlign: 'center', maxWidth: 300 }}>
-            Drag a section here from the bookmarks or click to open in sidebar
+        <Box sx={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: 0.12, pointerEvents: 'none' }}>
+          <Typography variant="h6" sx={{ textAlign: 'center', maxWidth: 280 }}>
+            Drag sections from bookmarks or click to open sidebar
           </Typography>
         </Box>
       )}
@@ -76,20 +63,23 @@ export default function Workspace({ panels, sectionContent, onPanelMove, onPanel
             onPanelResize(panel.sectionId, ref.offsetWidth, ref.offsetHeight, pos.x, pos.y);
           }}
           minWidth={280}
-          minHeight={180}
+          minHeight={150}
           dragHandleClassName="workspace-panel-handle"
           bounds="parent"
-          style={{ zIndex: 10 }}
+          disableDragging={panel.pinned}
+          enableResizing={!panel.pinned}
+          style={{ zIndex: panel.pinned ? 5 : 10 }}
         >
           <Paper
-            elevation={4}
+            elevation={panel.pinned ? 1 : 4}
             sx={{
               height: '100%',
               display: 'flex',
               flexDirection: 'column',
               overflow: 'hidden',
               border: 1,
-              borderColor: 'divider',
+              borderColor: panel.pinned ? 'primary.main' : 'divider',
+              opacity: panel.pinned ? 1 : undefined,
             }}
           >
             <Box
@@ -99,20 +89,32 @@ export default function Workspace({ panels, sectionContent, onPanelMove, onPanel
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 px: 1.5,
-                py: 0.5,
-                bgcolor: 'primary.main',
-                color: 'primary.contrastText',
-                cursor: 'grab',
+                py: 0.25,
+                bgcolor: panel.pinned ? 'primary.main' : 'action.hover',
+                color: panel.pinned ? 'primary.contrastText' : 'text.primary',
+                cursor: panel.pinned ? 'default' : 'grab',
                 userSelect: 'none',
-                minHeight: 32,
+                minHeight: 28,
+                borderBottom: 1,
+                borderColor: 'divider',
               }}
             >
-              <Typography variant="caption" fontWeight={600} sx={{ textTransform: 'uppercase', letterSpacing: 1 }}>
+              <Typography variant="caption" fontWeight={600} sx={{ textTransform: 'uppercase', letterSpacing: 0.5, fontSize: 11 }}>
                 {panel.title}
               </Typography>
-              <IconButton size="small" onClick={() => onPanelClose(panel.sectionId)} sx={{ color: 'inherit', p: 0.25 }}>
-                <CloseIcon fontSize="small" />
-              </IconButton>
+              <Box sx={{ display: 'flex', gap: 0 }}>
+                <IconButton
+                  size="small"
+                  onClick={() => onPanelTogglePin(panel.sectionId)}
+                  title={panel.pinned ? 'Unpin' : 'Pin in place'}
+                  sx={{ color: 'inherit', p: 0.25 }}
+                >
+                  {panel.pinned ? <PinIcon sx={{ fontSize: 14 }} /> : <UnpinIcon sx={{ fontSize: 14 }} />}
+                </IconButton>
+                <IconButton size="small" onClick={() => onPanelClose(panel.sectionId)} sx={{ color: 'inherit', p: 0.25 }}>
+                  <CloseIcon sx={{ fontSize: 14 }} />
+                </IconButton>
+              </Box>
             </Box>
             <Box sx={{ flex: 1, overflow: 'auto', p: 1.5 }}>
               {sectionContent(panel.sectionId)}

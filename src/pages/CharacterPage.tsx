@@ -7,9 +7,8 @@ import BookmarkBar, { SECTIONS } from '../components/layout/BookmarkBar';
 import RightSidebar from '../components/layout/RightSidebar';
 import Workspace, { type WorkspacePanel } from '../components/layout/Workspace';
 import IdentitySection from '../components/sections/IdentitySection';
-import AbilityScoresSection from '../components/sections/AbilityScoresSection';
+import AbilitySkillsSection from '../components/sections/AbilitySkillsSection';
 import CombatSection from '../components/sections/CombatSection';
-import SkillsSection from '../components/sections/SkillsSection';
 import SpellsSection from '../components/sections/SpellsSection';
 import InventorySection from '../components/sections/InventorySection';
 import FeaturesSection from '../components/sections/FeaturesSection';
@@ -19,16 +18,18 @@ import ShareDialog from '../components/sharing/ShareDialog';
 
 const sectionContentMap: Record<string, ReactNode> = {
   identity: <IdentitySection />,
-  abilities: <AbilityScoresSection />,
-  skills: <SkillsSection />,
+  abilities: <AbilitySkillsSection />,
+  skills: <AbilitySkillsSection />,
   combat: <CombatSection />,
   spells: <SpellsSection />,
   inventory: <InventorySection />,
   features: <FeaturesSection />,
   notes: <NotesSection />,
+  stats: <CharacterTopBar />,
 };
 
 function getSectionTitle(sectionId: string): string {
+  if (sectionId === 'stats') return 'Character Stats';
   return SECTIONS.find((s) => s.id === sectionId)?.label ?? sectionId;
 }
 
@@ -42,7 +43,17 @@ export default function CharacterPage() {
   const setActiveCharacter = useAppStore((s) => s.setActiveCharacter);
 
   const [sidebarSection, setSidebarSection] = useState<string | null>(null);
-  const [workspacePanels, setWorkspacePanels] = useState<WorkspacePanel[]>([]);
+  const [workspacePanels, setWorkspacePanels] = useState<WorkspacePanel[]>(() => [
+    {
+      sectionId: 'stats',
+      title: 'Character Stats',
+      x: 0,
+      y: 0,
+      width: 800,
+      height: 70,
+      pinned: false,
+    },
+  ]);
   const [restType, setRestType] = useState<'short' | 'long' | null>(null);
   const [shareOpen, setShareOpen] = useState(false);
 
@@ -55,10 +66,12 @@ export default function CharacterPage() {
   }, [id, characters, setActiveCharacter, navigate]);
 
   const handleSectionClick = useCallback((sectionId: string) => {
-    if (sidebarSection === sectionId) {
+    // "abilities" and "skills" both open the same combined section
+    const resolvedId = sectionId === 'skills' ? 'abilities' : sectionId;
+    if (sidebarSection === resolvedId) {
       setSidebarSection(null);
     } else {
-      setSidebarSection(sectionId);
+      setSidebarSection(resolvedId);
     }
   }, [sidebarSection]);
 
@@ -71,28 +84,31 @@ export default function CharacterPage() {
         sectionId: sidebarSection,
         title: getSectionTitle(sidebarSection),
         x: 20 + offset,
-        y: 20 + offset,
-        width: 400,
+        y: 80 + offset,
+        width: 420,
         height: 450,
+        pinned: false,
       }]);
     }
     setSidebarSection(null);
   }, [sidebarSection, workspacePanels]);
 
   const handleDropToWorkspace = useCallback((sectionId: string, x: number, y: number) => {
-    const existing = workspacePanels.find((p) => p.sectionId === sectionId);
+    const resolvedId = sectionId === 'skills' ? 'abilities' : sectionId;
+    const existing = workspacePanels.find((p) => p.sectionId === resolvedId);
     if (existing) {
-      setWorkspacePanels((prev) => prev.map((p) => p.sectionId === sectionId ? { ...p, x, y } : p));
+      setWorkspacePanels((prev) => prev.map((p) => p.sectionId === resolvedId ? { ...p, x, y } : p));
     } else {
       setWorkspacePanels((prev) => [...prev, {
-        sectionId,
-        title: getSectionTitle(sectionId),
+        sectionId: resolvedId,
+        title: getSectionTitle(resolvedId),
         x, y,
-        width: 400,
+        width: 420,
         height: 450,
+        pinned: false,
       }]);
     }
-    if (sidebarSection === sectionId) setSidebarSection(null);
+    if (sidebarSection === resolvedId) setSidebarSection(null);
   }, [workspacePanels, sidebarSection]);
 
   const handlePanelMove = useCallback((sectionId: string, x: number, y: number) => {
@@ -105,6 +121,10 @@ export default function CharacterPage() {
 
   const handlePanelClose = useCallback((sectionId: string) => {
     setWorkspacePanels((prev) => prev.filter((p) => p.sectionId !== sectionId));
+  }, []);
+
+  const handlePanelTogglePin = useCallback((sectionId: string) => {
+    setWorkspacePanels((prev) => prev.map((p) => p.sectionId === sectionId ? { ...p, pinned: !p.pinned } : p));
   }, []);
 
   const getSectionContent = useCallback((sectionId: string): ReactNode => {
@@ -140,37 +160,35 @@ export default function CharacterPage() {
     );
   }
 
-  // Desktop: top bar + workspace + bookmark bar + optional right sidebar
+  // Desktop: workspace with draggable panels + bookmark bar + optional sidebar
   return (
-    <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
-      <CharacterTopBar />
-      <Box sx={{ flex: 1, display: 'flex', overflow: 'hidden', minHeight: 0 }}>
-        {/* Workspace area */}
-        <Workspace
-          panels={workspacePanels}
-          sectionContent={getSectionContent}
-          onPanelMove={handlePanelMove}
-          onPanelResize={handlePanelResize}
-          onPanelClose={handlePanelClose}
-          onDrop={handleDropToWorkspace}
-        />
+    <Box sx={{ display: 'flex', height: '100%' }}>
+      {/* Workspace area (full space) */}
+      <Workspace
+        panels={workspacePanels}
+        sectionContent={getSectionContent}
+        onPanelMove={handlePanelMove}
+        onPanelResize={handlePanelResize}
+        onPanelClose={handlePanelClose}
+        onPanelTogglePin={handlePanelTogglePin}
+        onDrop={handleDropToWorkspace}
+      />
 
-        {/* Right sidebar (opened by bookmark click) */}
-        <RightSidebar
-          open={sidebarSection !== null}
-          title={sidebarTitle}
-          onClose={() => setSidebarSection(null)}
-          onDetach={handleDetachToWorkspace}
-        >
-          {sidebarSection && getSectionContent(sidebarSection)}
-        </RightSidebar>
+      {/* Right sidebar */}
+      <RightSidebar
+        open={sidebarSection !== null}
+        title={sidebarTitle}
+        onClose={() => setSidebarSection(null)}
+        onDetach={handleDetachToWorkspace}
+      >
+        {sidebarSection && getSectionContent(sidebarSection)}
+      </RightSidebar>
 
-        {/* Bookmark icons */}
-        <BookmarkBar
-          activeSectionId={sidebarSection}
-          onSectionClick={handleSectionClick}
-        />
-      </Box>
+      {/* Bookmark icons */}
+      <BookmarkBar
+        activeSectionId={sidebarSection}
+        onSectionClick={handleSectionClick}
+      />
 
       <RestDialog type={restType ?? 'short'} open={restType !== null} onClose={() => setRestType(null)} />
       <ShareDialog open={shareOpen} onClose={() => setShareOpen(false)} />

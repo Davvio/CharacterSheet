@@ -19,8 +19,7 @@ export interface SectionDef {
 
 export const SECTIONS: SectionDef[] = [
   { id: 'identity', label: 'Identity', icon: <IdentityIcon /> },
-  { id: 'abilities', label: 'Ability Scores', icon: <AbilitiesIcon /> },
-  { id: 'skills', label: 'Skills & Saves', icon: <SkillsIcon /> },
+  { id: 'abilities', label: 'Stats & Skills', icon: <AbilitiesIcon /> },
   { id: 'combat', label: 'Combat', icon: <CombatIcon /> },
   { id: 'spells', label: 'Spells', icon: <SpellsIcon /> },
   { id: 'inventory', label: 'Inventory', icon: <InventoryIcon /> },
