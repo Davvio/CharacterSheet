@@ -2,15 +2,17 @@ import { Box, Typography, Paper, Checkbox, Grid } from '@mui/material';
 import { useAppStore } from '../../store/store';
 import { getModifier, getProficiencyBonus, getSkillBonus, getSavingThrowBonus } from '../../utils/calculations';
 import NumericInput from '../shared/NumericInput';
+import RollPopupStack from '../shared/RollPopupStack';
+import { useSkillRolls } from '../../hooks/useSkillRolls';
 import type { AbilityName } from '../../types/character';
 
-const ABILITY_CONFIG: { key: AbilityName; label: string; short: string }[] = [
-  { key: 'str', label: 'Strength', short: 'STR' },
-  { key: 'dex', label: 'Dexterity', short: 'DEX' },
-  { key: 'con', label: 'Constitution', short: 'CON' },
-  { key: 'int', label: 'Intelligence', short: 'INT' },
-  { key: 'wis', label: 'Wisdom', short: 'WIS' },
-  { key: 'cha', label: 'Charisma', short: 'CHA' },
+const ABILITY_CONFIG: { key: AbilityName; label: string }[] = [
+  { key: 'str', label: 'Strength' },
+  { key: 'dex', label: 'Dexterity' },
+  { key: 'con', label: 'Constitution' },
+  { key: 'int', label: 'Intelligence' },
+  { key: 'wis', label: 'Wisdom' },
+  { key: 'cha', label: 'Charisma' },
 ];
 
 export default function AbilitySkillsSection() {
@@ -22,6 +24,7 @@ export default function AbilitySkillsSection() {
   const toggleSkillProficiency = useAppStore((s) => s.toggleSkillProficiency);
   const toggleSkillExpertise = useAppStore((s) => s.toggleSkillExpertise);
   const toggleSavingThrowProficiency = useAppStore((s) => s.toggleSavingThrowProficiency);
+  const { rolls, doRoll, closeRoll } = useSkillRolls();
 
   if (!character) return null;
 
@@ -39,7 +42,7 @@ export default function AbilitySkillsSection() {
       </Box>
 
       <Grid container spacing={1.5}>
-        {ABILITY_CONFIG.map(({ key, label, short }) => {
+        {ABILITY_CONFIG.map(({ key, label }) => {
           const score = abilityScores[key];
           const mod = getModifier(score);
           const save = savingThrows.find((st) => st.ability === key)!;
@@ -48,19 +51,10 @@ export default function AbilitySkillsSection() {
 
           return (
             <Grid key={key} size={{ xs: 12, sm: 6 }}>
-              <Paper
-                variant="outlined"
-                sx={{ p: 1.5, height: '100%' }}
-              >
-                {/* Ability header row */}
+              <Paper variant="outlined" sx={{ p: 1.5, height: '100%' }}>
+                {/* Ability header */}
                 <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: 1, pb: 1, borderBottom: 1, borderColor: 'divider' }}>
-                  <NumericInput
-                    value={score}
-                    onChange={(v) => setAbilityScore(key, v)}
-                    min={1}
-                    max={30}
-                    size="large"
-                  />
+                  <NumericInput value={score} onChange={(v) => setAbilityScore(key, v)} min={1} max={30} size="large" />
                   <Box sx={{ flex: 1 }}>
                     <Typography variant="caption" color="text.secondary" sx={{ fontSize: 10, textTransform: 'uppercase', letterSpacing: 1.5, lineHeight: 1 }}>
                       {label}
@@ -72,11 +66,12 @@ export default function AbilitySkillsSection() {
                 </Box>
 
                 {/* Saving Throw */}
-                <Row
+                <SkillRow
                   label="Saving Throw"
                   bonus={saveBonus}
                   proficient={save.isProficient}
                   onToggleProficiency={() => toggleSavingThrowProficiency(key)}
+                  onRoll={() => doRoll(`${label} Save`, saveBonus)}
                   isSave
                 />
 
@@ -84,7 +79,7 @@ export default function AbilitySkillsSection() {
                 {relatedSkills.map((skill) => {
                   const bonus = getSkillBonus(skill, score, level);
                   return (
-                    <Row
+                    <SkillRow
                       key={skill.name}
                       label={skill.name}
                       bonus={bonus}
@@ -92,6 +87,7 @@ export default function AbilitySkillsSection() {
                       expertise={skill.isExpertise}
                       onToggleProficiency={() => toggleSkillProficiency(skill.name)}
                       onToggleExpertise={() => toggleSkillExpertise(skill.name)}
+                      onRoll={() => doRoll(skill.name, bonus)}
                     />
                   );
                 })}
@@ -106,17 +102,20 @@ export default function AbilitySkillsSection() {
           );
         })}
       </Grid>
+
+      <RollPopupStack rolls={rolls} onClose={closeRoll} />
     </Box>
   );
 }
 
-function Row({
+function SkillRow({
   label,
   bonus,
   proficient,
   expertise,
   onToggleProficiency,
   onToggleExpertise,
+  onRoll,
   isSave,
 }: {
   label: string;
@@ -125,6 +124,7 @@ function Row({
   expertise?: boolean;
   onToggleProficiency: () => void;
   onToggleExpertise?: () => void;
+  onRoll: () => void;
   isSave?: boolean;
 }) {
   return (
@@ -138,12 +138,17 @@ function Row({
         borderRadius: 0.5,
         bgcolor: isSave ? 'action.hover' : 'transparent',
         mb: isSave ? 0.5 : 0,
+        cursor: 'pointer',
+        '&:hover': { bgcolor: 'action.selected' },
+        transition: '0.1s',
       }}
+      onClick={onRoll}
     >
       <Checkbox
         size="small"
         checked={proficient}
-        onChange={onToggleProficiency}
+        onChange={(e) => { e.stopPropagation(); onToggleProficiency(); }}
+        onClick={(e) => e.stopPropagation()}
         sx={{ p: 0, '& .MuiSvgIcon-root': { fontSize: 16 } }}
         title="Proficiency"
       />
@@ -151,7 +156,8 @@ function Row({
         <Checkbox
           size="small"
           checked={expertise ?? false}
-          onChange={onToggleExpertise}
+          onChange={(e) => { e.stopPropagation(); onToggleExpertise(); }}
+          onClick={(e) => e.stopPropagation()}
           disabled={!proficient}
           sx={{ p: 0, '& .MuiSvgIcon-root': { fontSize: 14 } }}
           title="Expertise"
