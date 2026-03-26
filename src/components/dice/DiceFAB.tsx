@@ -21,7 +21,7 @@ export default function DiceFAB() {
       sx={{
         position: 'fixed',
         bottom: { xs: 16, md: 24 },
-        right: { xs: '50%', md: 24 },
+        right: { xs: '50%', md: 64 },
         transform: { xs: 'translateX(50%)', md: 'none' },
         animation: `${bounce} 3s ease-in-out infinite`,
         zIndex: 1200,
