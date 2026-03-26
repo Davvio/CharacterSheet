@@ -15,7 +15,9 @@ export default function RightSidebar({ open, title, onClose, onDetach, children 
     <Slide direction="left" in={open} mountOnEnter unmountOnExit>
       <Box
         sx={{
-          width: { xs: '100%', sm: 380 },
+          width: { xs: '100%', sm: '40vw' },
+          minWidth: 360,
+          maxWidth: 600,
           maxWidth: '100vw',
           height: '100%',
           bgcolor: 'background.paper',
