@@ -16,9 +16,8 @@ export default function RightSidebar({ open, title, onClose, onDetach, children 
       <Box
         sx={{
           width: { xs: '100%', sm: '40vw' },
-          minWidth: 360,
-          maxWidth: 600,
-          maxWidth: '100vw',
+          minWidth: { sm: 360 },
+          maxWidth: { xs: '100vw', sm: 600 },
           height: '100%',
           bgcolor: 'background.paper',
           borderLeft: 1,

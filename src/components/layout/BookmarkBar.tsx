@@ -2,7 +2,6 @@ import { Box, IconButton, Tooltip } from '@mui/material';
 import {
   Person as IdentityIcon,
   Casino as AbilitiesIcon,
-  Checklist as SkillsIcon,
   Shield as CombatIcon,
   AutoFixHigh as SpellsIcon,
   Backpack as InventoryIcon,
