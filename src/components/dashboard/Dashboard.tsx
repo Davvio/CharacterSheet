@@ -16,6 +16,9 @@ import NotesSection from '../sections/NotesSection';
 import RestDialog from '../shared/RestDialog';
 import FloatingPanel from '../layout/FloatingPanel';
 import ShareDialog from '../sharing/ShareDialog';
+import QuickStats from './QuickStats';
+import BottomSheet from '../layout/BottomSheet';
+import RecentSections from '../layout/RecentSections';
 
 const sectionComponents: Record<string, { title: string; component: ReactNode }> = {
   identity: { title: 'Identity', component: <IdentitySection /> },
@@ -33,10 +36,12 @@ export default function Dashboard() {
   const isDesktop = useMediaQuery(theme.breakpoints.up('md'));
   const [restType, setRestType] = useState<'short' | 'long' | null>(null);
   const [shareOpen, setShareOpen] = useState(false);
+  const [mobileSheet, setMobileSheet] = useState<string | null>(null);
 
   const character = useAppStore((s) => { const id = s.activeCharacterId; return id ? s.characters[id] : null; });
   const openPanel = useAppStore((s) => s.openPanel);
   const openPanels = useAppStore((s) => s.openPanels);
+  const addRecentSection = useAppStore((s) => s.addRecentSection);
 
   if (!character) return <Typography>No character selected</Typography>;
 
@@ -46,9 +51,21 @@ export default function Dashboard() {
 
   const handleDetach = (sectionId: string) => openPanel(sectionId);
 
+  const handleOpenSection = (sectionId: string) => {
+    addRecentSection(sectionId);
+    if (isDesktop) {
+      openPanel(sectionId);
+    } else {
+      setMobileSheet(sectionId);
+    }
+  };
+
+  const mobileSheetSection = mobileSheet ? sectionComponents[mobileSheet] : null;
+
   return (
     <div>
       <CharacterHeader />
+      {!isDesktop && <QuickStats />}
       <Box sx={{ display: 'flex', gap: 1, mb: 2 }}>
         <Button variant="outlined" size="small" startIcon={<RestIcon />} onClick={() => setRestType('short')}>Short Rest</Button>
         <Button variant="outlined" size="small" startIcon={<RestIcon />} onClick={() => setRestType('long')}>Long Rest</Button>
@@ -110,6 +127,18 @@ export default function Dashboard() {
           </FloatingPanel>
         );
       })}
+
+      <RecentSections onOpen={handleOpenSection} />
+
+      {mobileSheetSection && (
+        <BottomSheet
+          open={mobileSheet !== null}
+          onClose={() => setMobileSheet(null)}
+          title={mobileSheetSection.title}
+        >
+          {mobileSheetSection.component}
+        </BottomSheet>
+      )}
     </div>
   );
 }

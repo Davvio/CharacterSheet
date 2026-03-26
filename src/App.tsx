@@ -5,6 +5,7 @@ import CharacterListPage from './pages/CharacterListPage';
 import CharacterPage from './pages/CharacterPage';
 import ImportPage from './pages/ImportPage';
 import SettingsPage from './pages/SettingsPage';
+import DiceRollerPage from './pages/DiceRollerPage';
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
             <Route path="/character/:id/:section" element={<CharacterPage />} />
             <Route path="/import" element={<ImportPage />} />
             <Route path="/settings" element={<SettingsPage />} />
+            <Route path="/dice" element={<DiceRollerPage />} />
           </Route>
         </Routes>
       </BrowserRouter>

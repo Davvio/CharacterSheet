@@ -1,6 +1,7 @@
 import { AppBar, Toolbar, Typography, IconButton, Container, Box } from '@mui/material';
 import { ArrowBack as ArrowBackIcon } from '@mui/icons-material';
 import { Outlet, useNavigate, useLocation } from 'react-router-dom';
+import DiceFAB from '../dice/DiceFAB';
 
 export default function AppShell() {
   const navigate = useNavigate();
@@ -24,6 +25,7 @@ export default function AppShell() {
       <Container maxWidth="lg" sx={{ flex: 1, py: 3 }}>
         <Outlet />
       </Container>
+      <DiceFAB />
     </Box>
   );
 }
