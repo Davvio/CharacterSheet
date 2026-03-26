@@ -236,13 +236,84 @@ Each slice exposes:
 - [ ] Responsive: desktop, tablet, mobile
 
 ### Theming
-- [ ] Base modern/clean theme
-- [ ] MUI ThemeProvider architecture ready for future theme additions
+- [ ] 4 themes available with theme selector in Settings
+- [ ] Arcane Elegance as default (dark + gold, Cinzel + DM Sans)
+- [ ] Ink & Paper (warm paper + black ink, Playfair Display + Outfit)
+- [ ] Neon Forge (ultra-dark + neon green/cyan, Syne + Space Mono)
+- [ ] Classic Stat Block (parchment #fdf1dc + maroon #58180d + golden #e69a28, Lora)
+- [ ] MUI ThemeProvider with runtime theme switching
+
+### Dice Roller
+- [ ] Accessible via floating dice FAB button (bottom center on mobile, bottom-right on desktop)
+- [ ] Quick roll buttons for all standard dice (d4, d6, d8, d10, d12, d20, d100)
+- [ ] Custom roll input (e.g. "2d6+4")
+- [ ] Semi-3D animated dice with bounce landing
+- [ ] Roll history with individual dice breakdown
+- [ ] Nat 20 / Nat 1 highlighted
+
+## Visual Design System
+
+### Themes
+
+**Arcane Elegance (Default):**
+- Background: `#0f0f1a` → `#1a1a2e` gradient
+- Primary accent: `#d4af37` (gold)
+- Text: `#e8e4d9` (warm white), `#f0ead6` (headings)
+- Heading font: Cinzel (serif, medieval feel)
+- Body font: DM Sans (clean, modern)
+- Card borders: `rgba(212,175,55,0.1)`
+- HP green: `#2ecc71`, Spell purple: `rgba(106,90,205)`
+
+**Ink & Paper:**
+- Background: `#f8f5f0` (warm paper)
+- Primary accent: `#2c2c2c` (black ink)
+- Highlight: `#c0392b` (red ink)
+- Heading font: Playfair Display
+- Body font: Outfit
+- Card borders: `1.5px solid #2c2c2c`, sharp corners
+- Diamond shapes for combat values
+
+**Neon Forge:**
+- Background: `#0a0a0f` → `#12121f` gradient
+- Primary accent: `#00ff88` (neon green), secondary: `#00ccff` (cyan)
+- Heading font: Syne (bold, futuristic)
+- Body/mono font: Space Mono
+- Glow effects: `box-shadow: 0 0 8px rgba(0,255,136,0.1)`
+- Gradient text for titles
+
+**Classic Stat Block:**
+- Background: `#fdf1dc` (parchment)
+- Primary accent: `#58180d` (dark maroon)
+- Golden bar: `#e69a28` for stat table headers
+- Divider: `#c9ad6a` (light gold)
+- Heading font: Lora (serif), `font-variant: small-caps`
+- Section headers with golden underline borders
+
+### Mobile Navigation Pattern
+
+**Hybrid Dashboard + Bottom Sheet + Floating Recents:**
+- Sticky header with quick stats: HP, AC, Initiative, spell slots (always visible)
+- Horizontal pills for section switching (Overview, Abilities, Skills, Spells, Gear)
+- Tap section card → bottom sheet slides up from bottom (draggable to full screen)
+- **Floating Recent Sections**: column of small icons on the right edge of the screen
+  - Each recently opened section appears as a rounded icon
+  - Tap to instantly reopen that section
+  - Small × button to dismiss, or swipe left to remove
+  - Animated entrance (slide in from right)
+  - Max 4-5 visible, oldest auto-removed
+- **Dice FAB**: floating action button at bottom center, opens dice roller page
+- Background dims when bottom sheet is open
+
+### Desktop Navigation Pattern
+
+- Dashboard with card grid (same as mobile overview but wider)
+- Click card → inline accordion expand OR click detach icon → floating draggable panel (react-rnd)
+- Multiple floating panels open simultaneously
+- Floating Recent Sections also available on desktop (right edge) as alternative to keeping panels open
 
 ## Future Enhancements (Out of Scope for V1)
 
 - **Wizard step-by-step** character creation
 - **PDF data extraction** for spells, items, features reference data
-- **Additional visual themes** (dark fantasy, colorful, etc.)
 - **Session/initiative tracker**
 - **Multi-class support** with combined hit dice tracking
