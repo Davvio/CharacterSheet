@@ -1,5 +1,6 @@
 import type { StateCreator } from 'zustand';
 import type { AppState } from '../store';
+import type { SavedPanel } from '../../types/character';
 
 export interface UiActions {
   openPanel: (sectionId: string) => void;
@@ -9,6 +10,7 @@ export interface UiActions {
   toggleExpandedCard: (sectionId: string) => void;
   addRecentSection: (sectionId: string) => void;
   removeRecentSection: (sectionId: string) => void;
+  saveLayout: (panels: SavedPanel[]) => void;
 }
 
 const MAX_RECENT_SECTIONS = 5;
@@ -71,5 +73,21 @@ export const createUiSlice: StateCreator<AppState, [], [], UiActions> = (set) =>
     set((state) => ({
       recentSections: state.recentSections.filter((id) => id !== sectionId),
     }));
+  },
+
+  saveLayout: (panels) => {
+    set((state) => {
+      const charId = state.activeCharacterId;
+      if (!charId || !state.characters[charId]) return state;
+      return {
+        characters: {
+          ...state.characters,
+          [charId]: {
+            ...state.characters[charId],
+            savedLayout: panels,
+          },
+        },
+      };
+    });
   },
 });

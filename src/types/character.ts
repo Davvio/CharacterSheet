@@ -118,6 +118,14 @@ export interface Note {
   content: string;
 }
 
+export interface SavedPanel {
+  sectionId: string;
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+}
+
 export interface Character {
   id: string;
   identity: CharacterIdentity;
@@ -131,6 +139,7 @@ export interface Character {
   inventory: InventoryItem[];
   features: Feature[];
   notes: Note[];
+  savedLayout?: SavedPanel[];
 }
 
 export interface CharacterFile {

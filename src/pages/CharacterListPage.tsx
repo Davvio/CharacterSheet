@@ -6,11 +6,11 @@ import {
 } from '@mui/material';
 import {
   Add as AddIcon, Delete as DeleteIcon, ContentCopy as CopyIcon,
-  Upload as UploadIcon, Settings as SettingsIcon,
+  Upload as UploadIcon, Settings as SettingsIcon, Download as DownloadIcon,
 } from '@mui/icons-material';
 import { useNavigate } from 'react-router-dom';
 import { useAppStore } from '../store/store';
-import { readCharacterFile } from '../utils/fileIO';
+import { readCharacterFile, downloadCharacterFile } from '../utils/fileIO';
 import { generateId } from '../utils/defaults';
 
 export default function CharacterListPage() {
@@ -99,6 +99,9 @@ export default function CharacterListPage() {
                   </Typography>
                 </CardContent>
                 <CardActions onClick={(e) => e.stopPropagation()}>
+                  <IconButton size="small" onClick={() => downloadCharacterFile(char)} title="Export JSON">
+                    <DownloadIcon fontSize="small" />
+                  </IconButton>
                   <IconButton size="small" onClick={() => handleDuplicate(char.id)} title="Duplicate">
                     <CopyIcon fontSize="small" />
                   </IconButton>

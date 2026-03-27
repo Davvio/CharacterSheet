@@ -1,7 +1,8 @@
-import { useEffect, useState, useCallback, type ReactNode } from 'react';
+import { useEffect, useState, useCallback, useRef, type ReactNode } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { Box, useMediaQuery, useTheme } from '@mui/material';
 import { useAppStore } from '../store/store';
+import type { SavedPanel } from '../types/character';
 import CharacterTopBar from '../components/layout/CharacterTopBar';
 import BookmarkBar, { SECTIONS } from '../components/layout/BookmarkBar';
 import RightSidebar from '../components/layout/RightSidebar';
@@ -41,21 +42,40 @@ export default function CharacterPage() {
 
   const characters = useAppStore((s) => s.characters);
   const setActiveCharacter = useAppStore((s) => s.setActiveCharacter);
+  const saveLayout = useAppStore((s) => s.saveLayout);
 
   const [sidebarSection, setSidebarSection] = useState<string | null>(null);
-  const [workspacePanels, setWorkspacePanels] = useState<WorkspacePanel[]>(() => [
-    {
+  const [workspacePanels, setWorkspacePanels] = useState<WorkspacePanel[]>(() => {
+    const saved = id ? characters[id]?.savedLayout : undefined;
+    if (saved && saved.length > 0) {
+      return saved.map((p) => ({
+        ...p,
+        title: getSectionTitle(p.sectionId),
+        pinned: true,
+      }));
+    }
+    return [{
       sectionId: 'stats',
       title: 'Character Stats',
-      x: 0,
-      y: 0,
-      width: 700,
-      height: 80,
+      x: 0, y: 0, width: 700, height: 80,
       pinned: false,
-    },
-  ]);
+    }];
+  });
   const [restType, setRestType] = useState<'short' | 'long' | null>(null);
   const [shareOpen, setShareOpen] = useState(false);
+
+  // Auto-save pinned panels to character data
+  const saveTimeoutRef = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => {
+    clearTimeout(saveTimeoutRef.current);
+    saveTimeoutRef.current = setTimeout(() => {
+      const pinned: SavedPanel[] = workspacePanels
+        .filter((p) => p.pinned)
+        .map(({ sectionId, x, y, width, height }) => ({ sectionId, x, y, width, height }));
+      saveLayout(pinned);
+    }, 500);
+    return () => clearTimeout(saveTimeoutRef.current);
+  }, [workspacePanels, saveLayout]);
 
   useEffect(() => {
     if (id && characters[id]) {
