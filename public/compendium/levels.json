@@ -1,0 +1,3951 @@
+[
+  {
+    "className": "Barbarian",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Rage",
+      "Unarmored Defense"
+    ],
+    "classSpecific": {
+      "rage_count": 2,
+      "rage_damage_bonus": 2,
+      "brutal_critical_dice": 0
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Reckless Attack",
+      "Danger Sense"
+    ],
+    "classSpecific": {
+      "rage_count": 2,
+      "rage_damage_bonus": 2,
+      "brutal_critical_dice": 0
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 3,
+    "profBonus": 2,
+    "features": [
+      "Primal Path"
+    ],
+    "classSpecific": {
+      "rage_count": 3,
+      "rage_damage_bonus": 2,
+      "brutal_critical_dice": 0
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "rage_count": 3,
+      "rage_damage_bonus": 2,
+      "brutal_critical_dice": 0
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 5,
+    "profBonus": 3,
+    "features": [
+      "Extra Attack",
+      "Fast Movement"
+    ],
+    "classSpecific": {
+      "rage_count": 3,
+      "rage_damage_bonus": 2,
+      "brutal_critical_dice": 0
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Path feature"
+    ],
+    "classSpecific": {
+      "rage_count": 4,
+      "rage_damage_bonus": 2,
+      "brutal_critical_dice": 0
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 7,
+    "profBonus": 3,
+    "features": [
+      "Feral Instinct"
+    ],
+    "classSpecific": {
+      "rage_count": 4,
+      "rage_damage_bonus": 2,
+      "brutal_critical_dice": 0
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "rage_count": 4,
+      "rage_damage_bonus": 2,
+      "brutal_critical_dice": 0
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 9,
+    "profBonus": 4,
+    "features": [
+      "Brutal Critical (1 die)"
+    ],
+    "classSpecific": {
+      "rage_count": 4,
+      "rage_damage_bonus": 3,
+      "brutal_critical_dice": 1
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Path feature"
+    ],
+    "classSpecific": {
+      "rage_count": 4,
+      "rage_damage_bonus": 3,
+      "brutal_critical_dice": 1
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 11,
+    "profBonus": 4,
+    "features": [
+      "Relentless Rage"
+    ],
+    "classSpecific": {
+      "rage_count": 4,
+      "rage_damage_bonus": 3,
+      "brutal_critical_dice": 1
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "rage_count": 5,
+      "rage_damage_bonus": 3,
+      "brutal_critical_dice": 1
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 13,
+    "profBonus": 5,
+    "features": [
+      "Brutal Critical (2 dice)"
+    ],
+    "classSpecific": {
+      "rage_count": 5,
+      "rage_damage_bonus": 3,
+      "brutal_critical_dice": 2
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Path feature"
+    ],
+    "classSpecific": {
+      "rage_count": 5,
+      "rage_damage_bonus": 3,
+      "brutal_critical_dice": 2
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 15,
+    "profBonus": 5,
+    "features": [
+      "Persistent Rage"
+    ],
+    "classSpecific": {
+      "rage_count": 5,
+      "rage_damage_bonus": 3,
+      "brutal_critical_dice": 2
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "rage_count": 5,
+      "rage_damage_bonus": 4,
+      "brutal_critical_dice": 2
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 17,
+    "profBonus": 6,
+    "features": [
+      "Brutal Critical (3 dice)"
+    ],
+    "classSpecific": {
+      "rage_count": 6,
+      "rage_damage_bonus": 4,
+      "brutal_critical_dice": 3
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Indomitable Might"
+    ],
+    "classSpecific": {
+      "rage_count": 6,
+      "rage_damage_bonus": 4,
+      "brutal_critical_dice": 3
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "rage_count": 6,
+      "rage_damage_bonus": 4,
+      "brutal_critical_dice": 3
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Primal Champion"
+    ],
+    "classSpecific": {
+      "rage_count": 9999,
+      "rage_damage_bonus": 4,
+      "brutal_critical_dice": 3
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Spellcasting: Bard",
+      "Bardic Inspiration (d6)"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 6,
+      "song_of_rest_die": 0,
+      "magical_secrets_max_5": 0,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Jack of All Trades",
+      "Song of Rest (d6)"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 6,
+      "song_of_rest_die": 6,
+      "magical_secrets_max_5": 0,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 3,
+    "profBonus": 2,
+    "features": [
+      "Expertise",
+      "Bard College"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 6,
+      "song_of_rest_die": 6,
+      "magical_secrets_max_5": 0,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 6,
+      "song_of_rest_die": 6,
+      "magical_secrets_max_5": 0,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 5,
+    "profBonus": 3,
+    "features": [
+      "Bardic Inspiration (d8)",
+      "Font of Inspiration"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 8,
+      "song_of_rest_die": 6,
+      "magical_secrets_max_5": 0,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Countercharm",
+      "Bard College feature"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 8,
+      "song_of_rest_die": 6,
+      "magical_secrets_max_5": 0,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 7,
+    "profBonus": 3,
+    "features": [],
+    "classSpecific": {
+      "bardic_inspiration_die": 8,
+      "song_of_rest_die": 6,
+      "magical_secrets_max_5": 0,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 8,
+      "song_of_rest_die": 6,
+      "magical_secrets_max_5": 0,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 9,
+    "profBonus": 4,
+    "features": [
+      "Song of Rest (d8)"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 8,
+      "song_of_rest_die": 8,
+      "magical_secrets_max_5": 0,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Expertise",
+      "Bardic Inspiration (d10)",
+      "Magical Secrets"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 10,
+      "song_of_rest_die": 8,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 11,
+    "profBonus": 4,
+    "features": [],
+    "classSpecific": {
+      "bardic_inspiration_die": 10,
+      "song_of_rest_die": 8,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 10,
+      "song_of_rest_die": 8,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 13,
+    "profBonus": 5,
+    "features": [
+      "Song of Rest (d10)"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 10,
+      "song_of_rest_die": 10,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 0,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Magical Secrets",
+      "Bard College feature"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 10,
+      "song_of_rest_die": 10,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 2,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 15,
+    "profBonus": 5,
+    "features": [
+      "Bardic Inspiration (d12)"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 12,
+      "song_of_rest_die": 10,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 2,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 12,
+      "song_of_rest_die": 10,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 2,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 17,
+    "profBonus": 6,
+    "features": [
+      "Song of Rest (d12)"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 12,
+      "song_of_rest_die": 12,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 2,
+      "magical_secrets_max_9": 0
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Magical Secrets"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 12,
+      "song_of_rest_die": 12,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 2,
+      "magical_secrets_max_9": 2
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 12,
+      "song_of_rest_die": 12,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 2,
+      "magical_secrets_max_9": 2
+    }
+  },
+  {
+    "className": "Bard",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Superior Inspiration"
+    ],
+    "classSpecific": {
+      "bardic_inspiration_die": 12,
+      "song_of_rest_die": 12,
+      "magical_secrets_max_5": 2,
+      "magical_secrets_max_7": 2,
+      "magical_secrets_max_9": 2
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Spellcasting: Cleric",
+      "Divine Domain",
+      "Domain Spells"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 0,
+      "destroy_undead_cr": 0
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Channel Divinity (1/rest)",
+      "Channel Divinity: Turn Undead",
+      "Divine Domain feature"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 1,
+      "destroy_undead_cr": 0
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 3,
+    "profBonus": 2,
+    "features": [
+      "Domain Spells"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 1,
+      "destroy_undead_cr": 0
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 1,
+      "destroy_undead_cr": 0
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 5,
+    "profBonus": 3,
+    "features": [
+      "Domain Spells",
+      "Destroy Undead (CR 1/2 or below)"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 1,
+      "destroy_undead_cr": 0.5
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Channel Divinity (2/rest)",
+      "Divine Domain feature"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 0.5
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 7,
+    "profBonus": 3,
+    "features": [
+      "Domain Spells"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 0.5
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement",
+      "Destroy Undead (CR 1 or below)",
+      "Divine Domain feature"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 1
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 9,
+    "profBonus": 4,
+    "features": [
+      "Domain Spells"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 1
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Divine Intervention"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 1
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 11,
+    "profBonus": 4,
+    "features": [
+      "Destroy Undead (CR 2 or below)"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 2
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 2
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 13,
+    "profBonus": 5,
+    "features": [],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 2
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Destroy Undead (CR 3 or below)"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 3
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 15,
+    "profBonus": 5,
+    "features": [],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 3
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 3
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 17,
+    "profBonus": 6,
+    "features": [
+      "Destroy Undead (CR 4 or below)",
+      "Divine Domain feature"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 2,
+      "destroy_undead_cr": 4
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Channel Divinity (3/rest)"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 3,
+      "destroy_undead_cr": 4
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 3,
+      "destroy_undead_cr": 4
+    }
+  },
+  {
+    "className": "Cleric",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Divine Intervention Improvement"
+    ],
+    "classSpecific": {
+      "channel_divinity_charges": 3,
+      "destroy_undead_cr": 4
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Spellcasting: Druid",
+      "Druidic"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 0,
+      "wild_shape_swim": false,
+      "wild_shape_fly": false
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Wild Shape (CR 1/4 or below, no flying or swim speed)",
+      "Druid Circle"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 0.25,
+      "wild_shape_swim": false,
+      "wild_shape_fly": false
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 3,
+    "profBonus": 2,
+    "features": [],
+    "classSpecific": {
+      "wild_shape_max_cr": 0.25,
+      "wild_shape_swim": false,
+      "wild_shape_fly": false
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Wild Shape (CR 1/2 or below, no flying speed)",
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 0.5,
+      "wild_shape_swim": true,
+      "wild_shape_fly": false
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 5,
+    "profBonus": 3,
+    "features": [],
+    "classSpecific": {
+      "wild_shape_max_cr": 0.5,
+      "wild_shape_swim": true,
+      "wild_shape_fly": false
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Druid Circle feature"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 0.5,
+      "wild_shape_swim": true,
+      "wild_shape_fly": false
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 7,
+    "profBonus": 3,
+    "features": [],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": false
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Wild Shape (CR 1 or below)",
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 9,
+    "profBonus": 4,
+    "features": [],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Druid Circle feature"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 11,
+    "profBonus": 4,
+    "features": [],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 13,
+    "profBonus": 5,
+    "features": [],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Druid Circle feature"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 15,
+    "profBonus": 5,
+    "features": [],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 17,
+    "profBonus": 6,
+    "features": [],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Timeless Body",
+      "Beast Spells"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Druid",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Archdruid"
+    ],
+    "classSpecific": {
+      "wild_shape_max_cr": 1,
+      "wild_shape_swim": true,
+      "wild_shape_fly": true
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Fighting Style",
+      "Second Wind"
+    ],
+    "classSpecific": {
+      "action_surges": 0,
+      "indomitable_uses": 0,
+      "extra_attacks": 0
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Action Surge (1 use)"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 0,
+      "extra_attacks": 0
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 3,
+    "profBonus": 2,
+    "features": [
+      "Martial Archetype"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 0,
+      "extra_attacks": 0
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 0,
+      "extra_attacks": 0
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 5,
+    "profBonus": 3,
+    "features": [
+      "Extra Attack"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 0,
+      "extra_attacks": 1
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 0,
+      "extra_attacks": 1
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 7,
+    "profBonus": 3,
+    "features": [
+      "Martial Archetype feature"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 0,
+      "extra_attacks": 1
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 0,
+      "extra_attacks": 1
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 9,
+    "profBonus": 4,
+    "features": [
+      "Indomitable (1 use)"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 1,
+      "extra_attacks": 1
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Martial Archetype feature"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 1,
+      "extra_attacks": 1
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 11,
+    "profBonus": 4,
+    "features": [
+      "Extra Attack (2)"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 1,
+      "extra_attacks": 2
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 1,
+      "extra_attacks": 2
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 13,
+    "profBonus": 5,
+    "features": [
+      "Indomitable (2 uses)"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 2,
+      "extra_attacks": 2
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 2,
+      "extra_attacks": 2
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 15,
+    "profBonus": 5,
+    "features": [
+      "Martial Archetype feature"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 2,
+      "extra_attacks": 2
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "action_surges": 1,
+      "indomitable_uses": 2,
+      "extra_attacks": 2
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 17,
+    "profBonus": 6,
+    "features": [
+      "Action Surge (2 uses)",
+      "Indomitable (3 uses)"
+    ],
+    "classSpecific": {
+      "action_surges": 2,
+      "indomitable_uses": 3,
+      "extra_attacks": 2
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Martial Archetype feature"
+    ],
+    "classSpecific": {
+      "action_surges": 2,
+      "indomitable_uses": 3,
+      "extra_attacks": 2
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "action_surges": 2,
+      "indomitable_uses": 3,
+      "extra_attacks": 2
+    }
+  },
+  {
+    "className": "Fighter",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Extra Attack (3)"
+    ],
+    "classSpecific": {
+      "action_surges": 2,
+      "indomitable_uses": 3,
+      "extra_attacks": 3
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Unarmored Defense",
+      "Martial Arts"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 4
+      },
+      "ki_points": 0,
+      "unarmored_movement": 0
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Ki",
+      "Flurry of Blows",
+      "Patient Defense",
+      "Step of the Wind",
+      "Unarmored Movement"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 4
+      },
+      "ki_points": 2,
+      "unarmored_movement": 10
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 3,
+    "profBonus": 2,
+    "features": [
+      "Monastic Tradition",
+      "Deflect Missiles"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 4
+      },
+      "ki_points": 3,
+      "unarmored_movement": 10
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement",
+      "Slow Fall"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 4
+      },
+      "ki_points": 4,
+      "unarmored_movement": 10
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 5,
+    "profBonus": 3,
+    "features": [
+      "Extra Attack",
+      "Stunning Strike"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 6
+      },
+      "ki_points": 5,
+      "unarmored_movement": 10
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Ki Empowered Strikes",
+      "Monastic Tradition feature"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 6
+      },
+      "ki_points": 6,
+      "unarmored_movement": 15
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 7,
+    "profBonus": 3,
+    "features": [
+      "Evasion",
+      "Stillness of Mind"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 6
+      },
+      "ki_points": 7,
+      "unarmored_movement": 15
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 6
+      },
+      "ki_points": 8,
+      "unarmored_movement": 15
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 9,
+    "profBonus": 4,
+    "features": [
+      "Unarmored Movement"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 6
+      },
+      "ki_points": 9,
+      "unarmored_movement": 15
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Purity of Body"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 6
+      },
+      "ki_points": 10,
+      "unarmored_movement": 20
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 11,
+    "profBonus": 4,
+    "features": [
+      "Monastic Tradition feature"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 8
+      },
+      "ki_points": 11,
+      "unarmored_movement": 20
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 8
+      },
+      "ki_points": 12,
+      "unarmored_movement": 20
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 13,
+    "profBonus": 5,
+    "features": [
+      "Tongue of the Sun and Moon"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 8
+      },
+      "ki_points": 13,
+      "unarmored_movement": 20
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Diamond Soul"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 8
+      },
+      "ki_points": 14,
+      "unarmored_movement": 25
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 15,
+    "profBonus": 5,
+    "features": [
+      "Timeless Body"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 8
+      },
+      "ki_points": 15,
+      "unarmored_movement": 25
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 8
+      },
+      "ki_points": 16,
+      "unarmored_movement": 25
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 17,
+    "profBonus": 6,
+    "features": [
+      "Monastic Tradition feature"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 10
+      },
+      "ki_points": 17,
+      "unarmored_movement": 25
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Empty Body"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 10
+      },
+      "ki_points": 18,
+      "unarmored_movement": 30
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 10
+      },
+      "ki_points": 19,
+      "unarmored_movement": 30
+    }
+  },
+  {
+    "className": "Monk",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Perfect Self"
+    ],
+    "classSpecific": {
+      "martial_arts": {
+        "dice_count": 1,
+        "dice_value": 10
+      },
+      "ki_points": 20,
+      "unarmored_movement": 30
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Divine Sense",
+      "Lay on Hands"
+    ],
+    "classSpecific": {
+      "aura_range": 0
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Fighting Style",
+      "Spellcasting: Paladin",
+      "Divine Smite"
+    ],
+    "classSpecific": {
+      "aura_range": 0
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 3,
+    "profBonus": 2,
+    "features": [
+      "Divine Health",
+      "Sacred Oath",
+      "Oath Spells",
+      "Channel Divinity"
+    ],
+    "classSpecific": {
+      "aura_range": 0
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "aura_range": 0
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 5,
+    "profBonus": 3,
+    "features": [
+      "Extra Attack"
+    ],
+    "classSpecific": {
+      "aura_range": 0
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Aura of Protection"
+    ],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 7,
+    "profBonus": 3,
+    "features": [
+      "Sacred Oath feature"
+    ],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 9,
+    "profBonus": 4,
+    "features": [],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Aura of Courage"
+    ],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 11,
+    "profBonus": 4,
+    "features": [
+      "Improved Divine Smite"
+    ],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 13,
+    "profBonus": 5,
+    "features": [],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Cleansing Touch"
+    ],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 15,
+    "profBonus": 5,
+    "features": [
+      "Sacred Oath feature"
+    ],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 17,
+    "profBonus": 6,
+    "features": [],
+    "classSpecific": {
+      "aura_range": 10
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Aura improvements"
+    ],
+    "classSpecific": {
+      "aura_range": 30
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "aura_range": 30
+    }
+  },
+  {
+    "className": "Paladin",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Sacred Oath feature"
+    ],
+    "classSpecific": {
+      "aura_range": 30
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Favored Enemy (1 type)",
+      "Natural Explorer (1 terrain type)"
+    ],
+    "classSpecific": {
+      "favored_enemies": 1,
+      "favored_terrain": 1
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Fighting Style",
+      "Spellcasting: Ranger"
+    ],
+    "classSpecific": {
+      "favored_enemies": 1,
+      "favored_terrain": 1
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 3,
+    "profBonus": 2,
+    "features": [
+      "Ranger Archetype",
+      "Primeval Awareness"
+    ],
+    "classSpecific": {
+      "favored_enemies": 1,
+      "favored_terrain": 1
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "favored_enemies": 1,
+      "favored_terrain": 1
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 5,
+    "profBonus": 3,
+    "features": [
+      "Extra Attack"
+    ],
+    "classSpecific": {
+      "favored_enemies": 1,
+      "favored_terrain": 1
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Favored Enemy (2 types)",
+      "Natural Explorer (2 terrain types)"
+    ],
+    "classSpecific": {
+      "favored_enemies": 2,
+      "favored_terrain": 2
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 7,
+    "profBonus": 3,
+    "features": [
+      "Ranger Archetype feature"
+    ],
+    "classSpecific": {
+      "favored_enemies": 2,
+      "favored_terrain": 2
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement",
+      "Land's Stride"
+    ],
+    "classSpecific": {
+      "favored_enemies": 2,
+      "favored_terrain": 2
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 9,
+    "profBonus": 4,
+    "features": [],
+    "classSpecific": {
+      "favored_enemies": 2,
+      "favored_terrain": 2
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Natural Explorer (3 terrain types)",
+      "Hide in Plain Sight"
+    ],
+    "classSpecific": {
+      "favored_enemies": 2,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 11,
+    "profBonus": 4,
+    "features": [
+      "Ranger Archetype feature"
+    ],
+    "classSpecific": {
+      "favored_enemies": 2,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "favored_enemies": 2,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 13,
+    "profBonus": 5,
+    "features": [],
+    "classSpecific": {
+      "favored_enemies": 2,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Favored Enemy (3 enemies)",
+      "Vanish"
+    ],
+    "classSpecific": {
+      "favored_enemies": 3,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 15,
+    "profBonus": 5,
+    "features": [
+      "Ranger Archetype feature"
+    ],
+    "classSpecific": {
+      "favored_enemies": 3,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "favored_enemies": 3,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 17,
+    "profBonus": 6,
+    "features": [],
+    "classSpecific": {
+      "favored_enemies": 3,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Feral Senses"
+    ],
+    "classSpecific": {
+      "favored_enemies": 3,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "favored_enemies": 3,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Ranger",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Foe Slayer"
+    ],
+    "classSpecific": {
+      "favored_enemies": 3,
+      "favored_terrain": 3
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Expertise",
+      "Sneak Attack",
+      "Thieves' Cant"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 1,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Cunning Action"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 1,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 3,
+    "profBonus": 2,
+    "features": [
+      "Roguish Archetype"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 2,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 2,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 5,
+    "profBonus": 3,
+    "features": [
+      "Uncanny Dodge"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 3,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Expertise"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 3,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 7,
+    "profBonus": 3,
+    "features": [
+      "Evasion"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 4,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 4,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 9,
+    "profBonus": 4,
+    "features": [
+      "Roguish Archetype feature"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 5,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 5,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 11,
+    "profBonus": 4,
+    "features": [
+      "Reliable Talent"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 6,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 6,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 13,
+    "profBonus": 5,
+    "features": [
+      "Roguish Archetype feature"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 7,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Blindsense"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 7,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 15,
+    "profBonus": 5,
+    "features": [
+      "Slippery Mind"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 8,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 8,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 17,
+    "profBonus": 6,
+    "features": [
+      "Roguish Archetype feature"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 9,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Elusive"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 9,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 10,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Rogue",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Stroke of Luck"
+    ],
+    "classSpecific": {
+      "sneak_attack": {
+        "dice_count": 10,
+        "dice_value": 6
+      }
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Spellcasting: Sorcerer",
+      "Sorcerous Origin"
+    ],
+    "classSpecific": {
+      "sorcery_points": 0,
+      "metamagic_known": 0,
+      "creating_spell_slots": []
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Font of Magic",
+      "Flexible Casting: Creating Spell Slots",
+      "Flexible Casting: Converting Spell Slot"
+    ],
+    "classSpecific": {
+      "sorcery_points": 2,
+      "metamagic_known": 0,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 3,
+    "profBonus": 2,
+    "features": [
+      "Metamagic"
+    ],
+    "classSpecific": {
+      "sorcery_points": 3,
+      "metamagic_known": 2,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sorcery_points": 4,
+      "metamagic_known": 2,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 5,
+    "profBonus": 3,
+    "features": [],
+    "classSpecific": {
+      "sorcery_points": 5,
+      "metamagic_known": 2,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Sorcerous Origin feature"
+    ],
+    "classSpecific": {
+      "sorcery_points": 6,
+      "metamagic_known": 2,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 7,
+    "profBonus": 3,
+    "features": [],
+    "classSpecific": {
+      "sorcery_points": 7,
+      "metamagic_known": 2,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sorcery_points": 8,
+      "metamagic_known": 2,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 9,
+    "profBonus": 4,
+    "features": [],
+    "classSpecific": {
+      "sorcery_points": 9,
+      "metamagic_known": 2,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Metamagic"
+    ],
+    "classSpecific": {
+      "sorcery_points": 10,
+      "metamagic_known": 3,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 11,
+    "profBonus": 4,
+    "features": [],
+    "classSpecific": {
+      "sorcery_points": 11,
+      "metamagic_known": 3,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sorcery_points": 12,
+      "metamagic_known": 3,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 13,
+    "profBonus": 5,
+    "features": [],
+    "classSpecific": {
+      "sorcery_points": 13,
+      "metamagic_known": 3,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Sorcerous Origin feature"
+    ],
+    "classSpecific": {
+      "sorcery_points": 14,
+      "metamagic_known": 3,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 15,
+    "profBonus": 5,
+    "features": [],
+    "classSpecific": {
+      "sorcery_points": 15,
+      "metamagic_known": 3,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sorcery_points": 16,
+      "metamagic_known": 4,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 17,
+    "profBonus": 6,
+    "features": [
+      "Metamagic"
+    ],
+    "classSpecific": {
+      "sorcery_points": 17,
+      "metamagic_known": 4,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Sorcerous Origin feature"
+    ],
+    "classSpecific": {
+      "sorcery_points": 18,
+      "metamagic_known": 4,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "sorcery_points": 19,
+      "metamagic_known": 4,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Sorcerer",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Sorcerous Restoration"
+    ],
+    "classSpecific": {
+      "sorcery_points": 20,
+      "metamagic_known": 4,
+      "creating_spell_slots": [
+        {
+          "spell_slot_level": 1,
+          "sorcery_point_cost": 2
+        },
+        {
+          "spell_slot_level": 2,
+          "sorcery_point_cost": 3
+        },
+        {
+          "spell_slot_level": 3,
+          "sorcery_point_cost": 5
+        },
+        {
+          "spell_slot_level": 4,
+          "sorcery_point_cost": 6
+        },
+        {
+          "spell_slot_level": 5,
+          "sorcery_point_cost": 7
+        }
+      ]
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Otherworldly Patron",
+      "Pact Magic"
+    ],
+    "classSpecific": {
+      "invocations_known": 0,
+      "mystic_arcanum_level_6": 0,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Eldritch Invocations"
+    ],
+    "classSpecific": {
+      "invocations_known": 2,
+      "mystic_arcanum_level_6": 0,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 3,
+    "profBonus": 2,
+    "features": [
+      "Pact Boon"
+    ],
+    "classSpecific": {
+      "invocations_known": 2,
+      "mystic_arcanum_level_6": 0,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "invocations_known": 3,
+      "mystic_arcanum_level_6": 0,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 5,
+    "profBonus": 3,
+    "features": [],
+    "classSpecific": {
+      "invocations_known": 3,
+      "mystic_arcanum_level_6": 0,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Otherworldly Patron feature"
+    ],
+    "classSpecific": {
+      "invocations_known": 4,
+      "mystic_arcanum_level_6": 0,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 7,
+    "profBonus": 3,
+    "features": [],
+    "classSpecific": {
+      "invocations_known": 4,
+      "mystic_arcanum_level_6": 0,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "invocations_known": 4,
+      "mystic_arcanum_level_6": 0,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 9,
+    "profBonus": 4,
+    "features": [],
+    "classSpecific": {
+      "invocations_known": 5,
+      "mystic_arcanum_level_6": 0,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Otherworldly Patron feature"
+    ],
+    "classSpecific": {
+      "invocations_known": 5,
+      "mystic_arcanum_level_6": 0,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 11,
+    "profBonus": 4,
+    "features": [
+      "Mystic Arcanum (6th level)"
+    ],
+    "classSpecific": {
+      "invocations_known": 5,
+      "mystic_arcanum_level_6": 1,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "invocations_known": 6,
+      "mystic_arcanum_level_6": 1,
+      "mystic_arcanum_level_7": 0,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 13,
+    "profBonus": 5,
+    "features": [
+      "Mystic Arcanum (7th level)"
+    ],
+    "classSpecific": {
+      "invocations_known": 6,
+      "mystic_arcanum_level_6": 1,
+      "mystic_arcanum_level_7": 1,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Otherworldly Patron feature"
+    ],
+    "classSpecific": {
+      "invocations_known": 6,
+      "mystic_arcanum_level_6": 1,
+      "mystic_arcanum_level_7": 1,
+      "mystic_arcanum_level_8": 0,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 15,
+    "profBonus": 5,
+    "features": [
+      "Mystic Arcanum (8th level)"
+    ],
+    "classSpecific": {
+      "invocations_known": 7,
+      "mystic_arcanum_level_6": 1,
+      "mystic_arcanum_level_7": 1,
+      "mystic_arcanum_level_8": 1,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "invocations_known": 7,
+      "mystic_arcanum_level_6": 1,
+      "mystic_arcanum_level_7": 1,
+      "mystic_arcanum_level_8": 1,
+      "mystic_arcanum_level_9": 0
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 17,
+    "profBonus": 6,
+    "features": [
+      "Mystic Arcanum (9th level)"
+    ],
+    "classSpecific": {
+      "invocations_known": 7,
+      "mystic_arcanum_level_6": 1,
+      "mystic_arcanum_level_7": 1,
+      "mystic_arcanum_level_8": 1,
+      "mystic_arcanum_level_9": 1
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 18,
+    "profBonus": 6,
+    "features": [],
+    "classSpecific": {
+      "invocations_known": 8,
+      "mystic_arcanum_level_6": 1,
+      "mystic_arcanum_level_7": 1,
+      "mystic_arcanum_level_8": 1,
+      "mystic_arcanum_level_9": 1
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "invocations_known": 8,
+      "mystic_arcanum_level_6": 1,
+      "mystic_arcanum_level_7": 1,
+      "mystic_arcanum_level_8": 1,
+      "mystic_arcanum_level_9": 1
+    }
+  },
+  {
+    "className": "Warlock",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Eldritch Master"
+    ],
+    "classSpecific": {
+      "invocations_known": 8,
+      "mystic_arcanum_level_6": 1,
+      "mystic_arcanum_level_7": 1,
+      "mystic_arcanum_level_8": 1,
+      "mystic_arcanum_level_9": 1
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 1,
+    "profBonus": 2,
+    "features": [
+      "Spellcasting: Wizard",
+      "Arcane Recovery"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 1
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 2,
+    "profBonus": 2,
+    "features": [
+      "Arcane Tradition"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 1
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 3,
+    "profBonus": 2,
+    "features": [],
+    "classSpecific": {
+      "arcane_recovery_levels": 2
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 4,
+    "profBonus": 2,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 2
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 5,
+    "profBonus": 3,
+    "features": [],
+    "classSpecific": {
+      "arcane_recovery_levels": 3
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 6,
+    "profBonus": 3,
+    "features": [
+      "Arcane Tradition feature"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 3
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 7,
+    "profBonus": 3,
+    "features": [],
+    "classSpecific": {
+      "arcane_recovery_levels": 4
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 8,
+    "profBonus": 3,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 4
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 9,
+    "profBonus": 4,
+    "features": [],
+    "classSpecific": {
+      "arcane_recovery_levels": 5
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 10,
+    "profBonus": 4,
+    "features": [
+      "Arcane Tradition feature"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 5
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 11,
+    "profBonus": 4,
+    "features": [],
+    "classSpecific": {
+      "arcane_recovery_levels": 6
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 12,
+    "profBonus": 4,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 6
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 13,
+    "profBonus": 5,
+    "features": [],
+    "classSpecific": {
+      "arcane_recovery_levels": 7
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 14,
+    "profBonus": 5,
+    "features": [
+      "Arcane Tradition feature"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 7
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 15,
+    "profBonus": 5,
+    "features": [],
+    "classSpecific": {
+      "arcane_recovery_levels": 8
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 16,
+    "profBonus": 5,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 8
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 17,
+    "profBonus": 6,
+    "features": [],
+    "classSpecific": {
+      "arcane_recovery_levels": 9
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 18,
+    "profBonus": 6,
+    "features": [
+      "Spell Mastery"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 9
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 19,
+    "profBonus": 6,
+    "features": [
+      "Ability Score Improvement"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 10
+    }
+  },
+  {
+    "className": "Wizard",
+    "level": 20,
+    "profBonus": 6,
+    "features": [
+      "Signature Spell"
+    ],
+    "classSpecific": {
+      "arcane_recovery_levels": 10
+    }
+  },
+  {
+    "className": "Barbarian",
+    "level": 3,
+    "features": [
+      "Frenzy"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Barbarian",
+    "level": 6,
+    "features": [
+      "Mindless Rage"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Barbarian",
+    "level": 10,
+    "features": [
+      "Intimidating Presence"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Barbarian",
+    "level": 14,
+    "features": [
+      "Retaliation"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Bard",
+    "level": 3,
+    "features": [
+      "Bonus Proficiencies",
+      "Cutting Words"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Bard",
+    "level": 6,
+    "features": [
+      "Additional Magical Secrets"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Bard",
+    "level": 14,
+    "features": [
+      "Peerless Skill"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Cleric",
+    "level": 1,
+    "features": [
+      "Bonus Proficiency",
+      "Disciple of Life"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Cleric",
+    "level": 2,
+    "features": [
+      "Channel Divinity: Preserve Life"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Cleric",
+    "level": 6,
+    "features": [
+      "Blessed Healer"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Cleric",
+    "level": 8,
+    "features": [
+      "Divine Strike"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Cleric",
+    "level": 17,
+    "features": [
+      "Supreme Healing"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Druid",
+    "level": 2,
+    "features": [
+      "Bonus Cantrip",
+      "Natural Recovery"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Druid",
+    "level": 6,
+    "features": [
+      "Land's Stride"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Druid",
+    "level": 10,
+    "features": [
+      "Nature's Ward"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Druid",
+    "level": 14,
+    "features": [
+      "Nature's Sanctuary"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Fighter",
+    "level": 3,
+    "features": [
+      "Improved Critical"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Fighter",
+    "level": 7,
+    "features": [
+      "Remarkable Athlete"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Fighter",
+    "level": 10,
+    "features": [
+      "Additional Fighting Style"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Fighter",
+    "level": 15,
+    "features": [
+      "Superior Critical"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Fighter",
+    "level": 18,
+    "features": [
+      "Survivor"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Monk",
+    "level": 3,
+    "features": [
+      "Open Hand Technique"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Monk",
+    "level": 6,
+    "features": [
+      "Wholeness of Body"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Monk",
+    "level": 11,
+    "features": [
+      "Tranquility"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Monk",
+    "level": 17,
+    "features": [
+      "Quivering Palm"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Paladin",
+    "level": 3,
+    "features": [
+      "Channel Divinity: Sacred Weapon",
+      "Channel Divinity: Turn the Unholy"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Paladin",
+    "level": 7,
+    "features": [
+      "Aura of Devotion"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Paladin",
+    "level": 15,
+    "features": [
+      "Purity of Spirit"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Paladin",
+    "level": 18,
+    "features": [],
+    "classSpecific": {}
+  },
+  {
+    "className": "Paladin",
+    "level": 20,
+    "features": [
+      "Holy Nimbus"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Ranger",
+    "level": 3,
+    "features": [
+      "Hunter's Prey"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Ranger",
+    "level": 7,
+    "features": [
+      "Defensive Tactics"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Ranger",
+    "level": 11,
+    "features": [
+      "Multiattack"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Ranger",
+    "level": 15,
+    "features": [
+      "Superior Hunter's Defense"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Rogue",
+    "level": 3,
+    "features": [
+      "Fast Hands",
+      "Second-Story Work"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Rogue",
+    "level": 9,
+    "features": [
+      "Supreme Sneak"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Rogue",
+    "level": 13,
+    "features": [
+      "Use Magic Device"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Rogue",
+    "level": 17,
+    "features": [
+      "Thief's Reflexes"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Sorcerer",
+    "level": 1,
+    "features": [
+      "Dragon Ancestor",
+      "Draconic Resilience"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Sorcerer",
+    "level": 6,
+    "features": [
+      "Elemental Affinity"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Sorcerer",
+    "level": 14,
+    "features": [
+      "Dragon Wings"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Sorcerer",
+    "level": 18,
+    "features": [
+      "Draconic Presence"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Warlock",
+    "level": 1,
+    "features": [
+      "Dark One's Blessing"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Warlock",
+    "level": 6,
+    "features": [
+      "Dark One's Own Luck"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Warlock",
+    "level": 10,
+    "features": [
+      "Fiendish Resilience"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Warlock",
+    "level": 14,
+    "features": [
+      "Hurl Through Hell"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Wizard",
+    "level": 2,
+    "features": [
+      "Evocation Savant",
+      "Sculpt Spells"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Wizard",
+    "level": 6,
+    "features": [
+      "Potent Cantrip"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Wizard",
+    "level": 10,
+    "features": [
+      "Empowered Evocation"
+    ],
+    "classSpecific": {}
+  },
+  {
+    "className": "Wizard",
+    "level": 14,
+    "features": [
+      "Overchannel"
+    ],
+    "classSpecific": {}
+  }
+]

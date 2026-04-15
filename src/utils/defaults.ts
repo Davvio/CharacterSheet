@@ -68,6 +68,7 @@ function createDefaultCombat(): CombatState {
     initiativeOverride: { ...noOverride },
     deathSaves: { successes: 0, failures: 0 },
     hitDice: { total: 1, used: 0, dieType: 'd10' },
+    conditions: [],
   };
 }
 

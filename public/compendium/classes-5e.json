@@ -1,0 +1,424 @@
+[
+  {
+    "name": "Barbarian",
+    "index": "barbarian",
+    "hitDie": 12,
+    "savingThrows": [
+      "STR",
+      "CON"
+    ],
+    "proficiencies": [
+      "Light Armor",
+      "Medium Armor",
+      "Shields",
+      "Simple Weapons",
+      "Martial Weapons"
+    ],
+    "skillChoices": {
+      "choose": 2,
+      "from": [
+        "Animal Handling",
+        "Athletics",
+        "Intimidation",
+        "Nature",
+        "Perception",
+        "Survival"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Berserker",
+        "index": "berserker"
+      }
+    ]
+  },
+  {
+    "name": "Bard",
+    "index": "bard",
+    "hitDie": 8,
+    "savingThrows": [
+      "DEX",
+      "CHA"
+    ],
+    "proficiencies": [
+      "Light Armor",
+      "Simple Weapons",
+      "Longswords",
+      "Rapiers",
+      "Shortswords",
+      "Hand crossbows"
+    ],
+    "skillChoices": {
+      "choose": 3,
+      "from": [
+        "Acrobatics",
+        "Animal Handling",
+        "Arcana",
+        "Athletics",
+        "Deception",
+        "History",
+        "Insight",
+        "Intimidation",
+        "Investigation",
+        "Medicine",
+        "Nature",
+        "Perception",
+        "Performance",
+        "Persuasion",
+        "Religion",
+        "Sleight of Hand",
+        "Stealth",
+        "Survival"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Lore",
+        "index": "lore"
+      }
+    ]
+  },
+  {
+    "name": "Cleric",
+    "index": "cleric",
+    "hitDie": 8,
+    "savingThrows": [
+      "WIS",
+      "CHA"
+    ],
+    "proficiencies": [
+      "Light Armor",
+      "Medium Armor",
+      "Shields",
+      "Simple Weapons"
+    ],
+    "skillChoices": {
+      "choose": 2,
+      "from": [
+        "History",
+        "Insight",
+        "Medicine",
+        "Persuasion",
+        "Religion"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Life",
+        "index": "life"
+      }
+    ]
+  },
+  {
+    "name": "Druid",
+    "index": "druid",
+    "hitDie": 8,
+    "savingThrows": [
+      "INT",
+      "WIS"
+    ],
+    "proficiencies": [
+      "Light Armor",
+      "Medium Armor",
+      "Shields",
+      "Clubs",
+      "Daggers",
+      "Javelins",
+      "Maces",
+      "Quarterstaffs",
+      "Sickles",
+      "Spears",
+      "Darts",
+      "Slings",
+      "Scimitars",
+      "Herbalism Kit"
+    ],
+    "skillChoices": {
+      "choose": 2,
+      "from": [
+        "Arcana",
+        "Animal Handling",
+        "Insight",
+        "Medicine",
+        "Nature",
+        "Perception",
+        "Religion",
+        "Survival"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Land",
+        "index": "land"
+      }
+    ]
+  },
+  {
+    "name": "Fighter",
+    "index": "fighter",
+    "hitDie": 10,
+    "savingThrows": [
+      "STR",
+      "CON"
+    ],
+    "proficiencies": [
+      "All armor",
+      "Shields",
+      "Simple Weapons",
+      "Martial Weapons"
+    ],
+    "skillChoices": {
+      "choose": 2,
+      "from": [
+        "Acrobatics",
+        "Animal Handling",
+        "Athletics",
+        "History",
+        "Insight",
+        "Intimidation",
+        "Perception",
+        "Survival"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Champion",
+        "index": "champion"
+      }
+    ]
+  },
+  {
+    "name": "Monk",
+    "index": "monk",
+    "hitDie": 8,
+    "savingThrows": [
+      "STR",
+      "DEX"
+    ],
+    "proficiencies": [
+      "Simple Weapons",
+      "Shortswords"
+    ],
+    "skillChoices": {
+      "choose": 2,
+      "from": [
+        "Acrobatics",
+        "Athletics",
+        "History",
+        "Insight",
+        "Religion",
+        "Stealth"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Open Hand",
+        "index": "open-hand"
+      }
+    ]
+  },
+  {
+    "name": "Paladin",
+    "index": "paladin",
+    "hitDie": 10,
+    "savingThrows": [
+      "WIS",
+      "CHA"
+    ],
+    "proficiencies": [
+      "All armor",
+      "Shields",
+      "Simple Weapons",
+      "Martial Weapons"
+    ],
+    "skillChoices": {
+      "choose": 2,
+      "from": [
+        "Athletics",
+        "Insight",
+        "Intimidation",
+        "Medicine",
+        "Persuasion",
+        "Religion"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Devotion",
+        "index": "devotion"
+      }
+    ]
+  },
+  {
+    "name": "Ranger",
+    "index": "ranger",
+    "hitDie": 10,
+    "savingThrows": [
+      "STR",
+      "DEX"
+    ],
+    "proficiencies": [
+      "Light Armor",
+      "Medium Armor",
+      "Shields",
+      "Simple Weapons",
+      "Martial Weapons"
+    ],
+    "skillChoices": {
+      "choose": 3,
+      "from": [
+        "Animal Handling",
+        "Athletics",
+        "Insight",
+        "Investigation",
+        "Nature",
+        "Perception",
+        "Stealth",
+        "Survival"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Hunter",
+        "index": "hunter"
+      }
+    ]
+  },
+  {
+    "name": "Rogue",
+    "index": "rogue",
+    "hitDie": 8,
+    "savingThrows": [
+      "DEX",
+      "INT"
+    ],
+    "proficiencies": [
+      "Light Armor",
+      "Simple Weapons",
+      "Longswords",
+      "Rapiers",
+      "Shortswords",
+      "Hand crossbows",
+      "Thieves' Tools"
+    ],
+    "skillChoices": {
+      "choose": 4,
+      "from": [
+        "Acrobatics",
+        "Athletics",
+        "Deception",
+        "Insight",
+        "Intimidation",
+        "Investigation",
+        "Perception",
+        "Performance",
+        "Persuasion",
+        "Sleight of Hand",
+        "Stealth"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Thief",
+        "index": "thief"
+      }
+    ]
+  },
+  {
+    "name": "Sorcerer",
+    "index": "sorcerer",
+    "hitDie": 6,
+    "savingThrows": [
+      "CON",
+      "CHA"
+    ],
+    "proficiencies": [
+      "Daggers",
+      "Darts",
+      "Slings",
+      "Quarterstaffs",
+      "Crossbows, light"
+    ],
+    "skillChoices": {
+      "choose": 2,
+      "from": [
+        "Arcana",
+        "Deception",
+        "Insight",
+        "Intimidation",
+        "Persuasion",
+        "Religion"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Draconic",
+        "index": "draconic"
+      }
+    ]
+  },
+  {
+    "name": "Warlock",
+    "index": "warlock",
+    "hitDie": 8,
+    "savingThrows": [
+      "WIS",
+      "CHA"
+    ],
+    "proficiencies": [
+      "Light Armor",
+      "Simple Weapons"
+    ],
+    "skillChoices": {
+      "choose": 2,
+      "from": [
+        "Arcana",
+        "Deception",
+        "History",
+        "Intimidation",
+        "Investigation",
+        "Nature",
+        "Religion"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Fiend",
+        "index": "fiend"
+      }
+    ]
+  },
+  {
+    "name": "Wizard",
+    "index": "wizard",
+    "hitDie": 6,
+    "savingThrows": [
+      "INT",
+      "WIS"
+    ],
+    "proficiencies": [
+      "Daggers",
+      "Darts",
+      "Slings",
+      "Quarterstaffs",
+      "Crossbows, light"
+    ],
+    "skillChoices": {
+      "choose": 2,
+      "from": [
+        "Arcana",
+        "History",
+        "Insight",
+        "Investigation",
+        "Medicine",
+        "Religion"
+      ]
+    },
+    "subclasses": [
+      {
+        "name": "Evocation",
+        "index": "evocation"
+      }
+    ]
+  }
+]

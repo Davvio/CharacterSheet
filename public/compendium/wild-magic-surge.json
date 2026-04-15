@@ -1,0 +1,102 @@
+[
+  {
+    "roll": "25-28",
+    "effect": "You are transported to the Astral Plan e until spell slot, you can create an effect of your choice the end of your next turn. You then return on that table. You can choose any effect in the table to the space you previously occupied or the except for the final row, and if the chosen effect in- nearest unoccupied space if that space is volves a roll, you must make it. occupied. Once you use this feature, you can't do so again"
+  },
+  {
+    "roll": "29-32",
+    "effect": "The next time you cast a spell that deals until you finish a Long Rest. damage within the next minute, don't roll the spell's damage dice for the damage. In- stead use the highest number possible for ldl00 Effect each damage die."
+  },
+  {
+    "roll": "01-04",
+    "effect": "Roll on this table at the start of each of your"
+  },
+  {
+    "roll": "33-36",
+    "effect": "You have Resistance to all damage for the turns for the next minute, ignoring this re- next minute. suit on subsequent rolls."
+  },
+  {
+    "roll": "37-40",
+    "effect": "You turn into a potted plant until the start"
+  },
+  {
+    "roll": "05-08",
+    "effect": "A creature that is Friendly toward you ap- pears in a random unoccupied space within of your next turn. Wh ile you 're a plant, you 60 feet of you. The creature is under the have the Incapacitated condition and have DM 's control and disappears l minute later. Vulnerability to all damage. If you drop to 0 Roll ld4 to determine the creature: on a Hit Points, your pot breaks, and your form reverts. 1, a Modron Duodrone appears; on a 2, a Flumph appears; on a 3, a Modron Mono-"
+  },
+  {
+    "roll": "41-44",
+    "effect": "For the next minute, you can teleport up to drone appears; on a 4, a Unicorn appears. 20 feet as a Bonus Action on each of your See the Monster Manual for the creature's turns. stat block."
+  },
+  {
+    "roll": "45-48",
+    "effect": "You and up to three creatures you choose"
+  },
+  {
+    "roll": "09-12",
+    "effect": "For the next minute, you regain 5 Hit Points within 30 feet of you have the Invisible con- at the start of each of your turns. dition for l m inute. This invisibility ends on"
+  },
+  {
+    "roll": "13-16",
+    "effect": "Creatures have Disadvantage on saving a creature immediately after it makes an at- throws against the next spell you cast in the tack roll, deals damage, or casts a spell. next minute that involves a saving throw."
+  },
+  {
+    "roll": "49-52",
+    "effect": "A spectral shield hovers near you for the"
+  },
+  {
+    "roll": "17-20",
+    "effect": "You are subjected to an effect that lasts for next minute, granting you a +2 bonus to AC l minute unless its description says other- and immunity to Magic Missile. wise. Roll ld8 to determine the effect: on a"
+  },
+  {
+    "roll": "53-56",
+    "effect": "You can take one extra action on this turn. 1, you're surrounded by faint, ethereal music"
+  },
+  {
+    "roll": "57-60",
+    "effect": "You cast a random spell. If the spell nor- only you and creatures within 5 feet of you mally requires Concentration, it doesn't can hear; on a 2, your size increases by one require Concentration in th is case; the size category; on a 3, you grow a long beard spell lasts for its full duration. Roll ldl0 to made of feathers that remains until you determine the spell: on a 1, Confusion; on sneeze, at which point the feathers explode a 2, Fireball; on a 3, Fog Cloud; on a 4, Fly from your face and vanish; on a 4, you must (cast on a random creature within 60 feet of shout when you speak; on a 5, illusory but- you), on a 5, Grease; on a 6, Levitate (cast terflies flutter in the air within 10 feet of you; on yourself); on a 7, Magic M issile (cast as a on a 6, an eye appears on your forehead, level 5 spell); on an 8, Mirror Image; on a 9, granting you Advantage on Wisdom (Per- Polymorph (cast on yourself), and if you fail ception) checks; on an 7, pink bubbles float the saving throw, you turn into a Goat (see out of your mouth whenever you speak; on appendix B); on a 10, See Invisibility. an 8, your skin turns a vibrant shade of blue"
+  },
+  {
+    "roll": "61-64",
+    "effect": "For the next m inute, any flammable, non- for 24 hours or until the effect is ended by a magical object you touch that isn't being Remove Curse spell. worn or carried by another creature bursts"
+  },
+  {
+    "roll": "21-24",
+    "effect": "For the next minute, all your spells with a into flame, takes ld4 Fire damage, and is casting time of an action have a casting time burning. :,. of a Bonus Action. ldl00 Effect"
+  },
+  {
+    "roll": "65-68",
+    "effect": "If you die within the next hour, you immedi- ately revive as if by the Reincarnate spell."
+  },
+  {
+    "roll": "69-72",
+    "effect": "You have the Frightened condition until the end of your next turn. The DM determines the source of your fear."
+  },
+  {
+    "roll": "73-76",
+    "effect": "You teleport up to 60 feet to an unoccupied space you can see."
+  },
+  {
+    "roll": "77-80",
+    "effect": "A random creature within 60 feet of you has the Poisoned condition for ld4 hours."
+  },
+  {
+    "roll": "81-84",
+    "effect": "You radiate Bright Light in a 30-foot radius for the next minute. Any creature that ends its turn within 5 feet of you has the Blinded condition until the end of its next turn."
+  },
+  {
+    "roll": "85-88",
+    "effect": "Up to three creatures of your choice that you can see within 30 feet of you take ldl0 Ne- crotic damage. You regain Hit Points equal to the sum of the Necrotic damage dealt. ldl00 Effect"
+  },
+  {
+    "roll": "89-92",
+    "effect": "Up to three creatures of your choice that you can see within 30 feet of you take 4dl 0 Lightning damage."
+  },
+  {
+    "roll": "93-96",
+    "effect": "You and all creatures within 30 feet of you have Vulnerability to Piercing damage for the next minute."
+  },
+  {
+    "roll": "97-00",
+    "effect": "Roll ld6: On a 1, you regain 2d10 Hit Points; on a 2, one ally of your choice within 300 feet of you regains 2d10 Hit Points; on a 3, you regain your lowest-level expended spell slot; on a 4, one ally of your choice within 300 feet of you regains their lowest-level ex- pended spell slot; on a 5, you regain all your expended Sorcery Points; on a 6, all the ef- fects of row 17-20 affect you simultaneously."
+  }
+]

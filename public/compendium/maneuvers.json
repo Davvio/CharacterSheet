@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Ambush",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Bait and Switch",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Commander's Strike",
+    "description": "action on your turn, you can replace one of your attacks to direct one of your companions to strike. When you do so, choose a willing creature who can see or hear you and expend one Superiority Die. That creature can immediately use its Reaction to make one attack with a weapon or an Unarmed Strike, adding the Superior ity Die to the attack's damage roll on a hit. Commanding Pr·esence. When you make a Cha- risma ([ntirnidation, Performance, or Persuasion) check, you can expend one Superiority Die and add that die to the roll. Disarming Attack. When you hit a creature with an attack roll, you can expend one Superiority Die to attempt to disarm the target. Add the Superiority Die roll to the attack's damage roll. The target must succeed on a Strength saving throw or drop one ob- ject of your choice that it's holding, with the object landing in its space. Distracting Strike. When you hit a creature with an attack roll, you can expend one Superiority Die to distract the target. Add the Sup",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Commanding Presence",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Disarming Attack",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Distracting Strike",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Evasive Footwork",
+    "description": "expend one Superiority Die and take the Disengage action. You also roll the die and add the number rolled to your AC until the start of your next turn. Feinting Attack As a Bonus Action, you can ex- pend one Superiority Die to feint, choosing one creature within 5 feet of yourself as your target. You have Advantage on your next attack roll against that target this turn. If that attack hits, add the Superiority Die to the attack's damage roll. Goading Attack When you hit a creature with an attack roll, you can expend one Superiority Die to attempt to goad the target into attacking you. Add the Superiority Die to the attack's damage roll. The target must succeed on a Wisdom saving throw or have Disadvantage on attack rolls against targets other than you until the end of your next turn. Lunging Attack As a Bonus Action, you can ex- pend one Superiority Die and take the Dash action. If you move at least 5 feet in a straight line imme- diately before hitting with a melee attack as part of t",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Feinting Attack",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Goading Attack",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Lunging Attack",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Maneuvering Attack",
+    "description": "with an attack roll, you can expend one Superiority Die to maneuver one of your comrades into another position. Add the Superiority Die roll to the attack's damage roll, and choose a willing creature who can see or hear you. That creature can use its Reaction to move up to half its Speed without provoking an Opportunity Attack from the target of your attack. Menacing Attack. When you hit a creature with an attack roll, you can expend one Superiority Die to attempt to frighten the target. Add the Supe- riority Die to the attack's damage roll. The target must succeed on a Wisdom saving throw or have the Frightened condition until the end of your next turn. Parry. When another creature damages you with a melee attack roll, you can take a Reaction and ex- pend one Superiority Die to reduce the damage by the number you roll on your Superiority Die plus your Strength or Dexterity modifier (your choice). Precision Attack. When you miss with an attack roll, you can expend one Superiority Die, ",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Menacing Attack",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Parry",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Precision Attack",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Pushing Attack",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Rally",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Riposte",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Sweeping Attack",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Tactical Assessment",
+    "description": "gence (History or Investigation) check or a Wisdom (Insight) check, you can expend one Superiority Die and add that die to the ability check. Trip Attack. When you hit a creature with an attack roll using a weapon or an Unarmed Strike, you can expend one Superiority Die and add the die to the attack's damage roll. If the target is Large or smaller, it must succeed on a Strength saving throw or have the Prone condition. CH APTE R 3 I C H A RACT ER CL.-\\SSES CHAMPION ~:.:..:...:,:..:_ _____________ -- Pursue Physical Excellence in Combat A Champion focuses on the development of martial prowess in a relentless pursuit of victory. Champi- ons combine rigorous training with physical excel- lence to deal devastating blows, withstand peril, and garner glory. Whether in athletic contests or bloody battle, Champions strive for the crown of the victor. LEVEL 3: IMPROVED CRITICAL Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a roll of 19 or 20 on the d20. LEVEL 3:",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  },
+  {
+    "name": "Trip Attack",
+    "description": "See Player's Handbook 2024, p.93-94",
+    "className": "Fighter",
+    "subclassName": "Battle Master"
+  }
+]

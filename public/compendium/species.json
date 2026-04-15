@@ -1,0 +1,375 @@
+{
+  "species": [
+    {
+      "name": "Dragonborn",
+      "description": "",
+      "type": "Humanoid",
+      "size": "Medium",
+      "speed": 30,
+      "traits": [
+        "Darkvision (60 ft.)",
+        "Draconic Flight"
+      ],
+      "subspecies": [
+        "Draconic Ancestor: Black",
+        "Draconic Ancestor: Blue",
+        "Draconic Ancestor: Brass",
+        "Draconic Ancestor: Bronze",
+        "Draconic Ancestor: Copper",
+        "Draconic Ancestor: Gold",
+        "Draconic Ancestor: Green",
+        "Draconic Ancestor: Red",
+        "Draconic Ancestor: Silver",
+        "Draconic Ancestor: White"
+      ]
+    },
+    {
+      "name": "Dwarf",
+      "description": "",
+      "type": "Humanoid",
+      "size": "Medium",
+      "speed": 30,
+      "traits": [
+        "Darkvision (120 ft.)",
+        "Dwarven Resilience",
+        "Dwarven Toughness",
+        "Stonecunning"
+      ],
+      "subspecies": []
+    },
+    {
+      "name": "Elf",
+      "description": "",
+      "type": "Humanoid",
+      "size": "Medium",
+      "speed": 30,
+      "traits": [
+        "Darkvision (60 ft.)",
+        "Elven Lineage",
+        "Fey Ancestry",
+        "Keen Senses",
+        "Trance"
+      ],
+      "subspecies": [
+        "Elven Lineage: Drow",
+        "Elven Lineage: High Elf",
+        "Elven Lineage: Wood Elf"
+      ]
+    },
+    {
+      "name": "Gnome",
+      "description": "",
+      "type": "Humanoid",
+      "size": "Small",
+      "speed": 30,
+      "traits": [
+        "Darkvision (60 ft.)",
+        "Gnomish Cunning",
+        "Gnomish Lineage"
+      ],
+      "subspecies": [
+        "Gnomish Lineage: Forest Gnome",
+        "Gnomish Lineage: Rock Gnome"
+      ]
+    },
+    {
+      "name": "Goliath",
+      "description": "",
+      "type": "Humanoid",
+      "size": "Medium",
+      "speed": 35,
+      "traits": [
+        "Giant Ancestry",
+        "Large Form",
+        "Powerful Build"
+      ],
+      "subspecies": [
+        "Giant Ancestry: Cloud's Jaunt",
+        "Giant Ancestry: Fire's Burn",
+        "Giant Ancestry: Frost's Chill",
+        "Giant Ancestry: Hill's Tumble",
+        "Giant Ancestry: Stone's Endurance",
+        "Giant Ancestry: Storm's Thunder"
+      ]
+    },
+    {
+      "name": "Halfling",
+      "description": "",
+      "type": "Humanoid",
+      "size": "Small",
+      "speed": 30,
+      "traits": [
+        "Brave",
+        "Halfling Nimbleness",
+        "Luck",
+        "Naturally Stealthy"
+      ],
+      "subspecies": []
+    },
+    {
+      "name": "Human",
+      "description": "",
+      "type": "Humanoid",
+      "size": "Medium",
+      "speed": 30,
+      "traits": [
+        "Resourceful",
+        "Skillful",
+        "Versatile"
+      ],
+      "subspecies": []
+    },
+    {
+      "name": "Orc",
+      "description": "",
+      "type": "Humanoid",
+      "size": "Medium",
+      "speed": 30,
+      "traits": [
+        "Adrenaline Rush",
+        "Darkvision (120 ft.)",
+        "Relentless Endurance"
+      ],
+      "subspecies": []
+    },
+    {
+      "name": "Tiefling",
+      "description": "",
+      "type": "Humanoid",
+      "size": "Medium",
+      "speed": 30,
+      "traits": [
+        "Darkvision (60 ft.)",
+        "Fiendish Legacy",
+        "Otherworldly Presence"
+      ],
+      "subspecies": [
+        "Fiendish Legacy: Abyssal",
+        "Fiendish Legacy: Chthonic",
+        "Fiendish Legacy: Infernal"
+      ]
+    }
+  ],
+  "subspecies": [
+    {
+      "name": "Draconic Ancestor: Black",
+      "description": "",
+      "parentSpecies": "Dragonborn",
+      "traits": [
+        "Breath Weapon: Acid",
+        "Damage Resistance: Acid"
+      ]
+    },
+    {
+      "name": "Draconic Ancestor: Blue",
+      "description": "",
+      "parentSpecies": "Dragonborn",
+      "traits": [
+        "Breath Weapon: Lightning",
+        "Damage Resistance: Lightning"
+      ]
+    },
+    {
+      "name": "Draconic Ancestor: Brass",
+      "description": "",
+      "parentSpecies": "Dragonborn",
+      "traits": [
+        "Breath Weapon: Fire",
+        "Damage Resistance: Fire"
+      ]
+    },
+    {
+      "name": "Draconic Ancestor: Bronze",
+      "description": "",
+      "parentSpecies": "Dragonborn",
+      "traits": [
+        "Breath Weapon: Lightning",
+        "Damage Resistance: Lightning"
+      ]
+    },
+    {
+      "name": "Draconic Ancestor: Copper",
+      "description": "",
+      "parentSpecies": "Dragonborn",
+      "traits": [
+        "Breath Weapon: Acid",
+        "Damage Resistance: Acid"
+      ]
+    },
+    {
+      "name": "Draconic Ancestor: Gold",
+      "description": "",
+      "parentSpecies": "Dragonborn",
+      "traits": [
+        "Breath Weapon: Fire",
+        "Damage Resistance: Fire"
+      ]
+    },
+    {
+      "name": "Draconic Ancestor: Green",
+      "description": "",
+      "parentSpecies": "Dragonborn",
+      "traits": [
+        "Breath Weapon: Poison",
+        "Damage Resistance: Poison"
+      ]
+    },
+    {
+      "name": "Draconic Ancestor: Red",
+      "description": "",
+      "parentSpecies": "Dragonborn",
+      "traits": [
+        "Breath Weapon: Fire",
+        "Damage Resistance: Fire"
+      ]
+    },
+    {
+      "name": "Draconic Ancestor: Silver",
+      "description": "",
+      "parentSpecies": "Dragonborn",
+      "traits": [
+        "Breath Weapon: Cold",
+        "Damage Resistance: Cold"
+      ]
+    },
+    {
+      "name": "Draconic Ancestor: White",
+      "description": "",
+      "parentSpecies": "Dragonborn",
+      "traits": [
+        "Breath Weapon: Cold",
+        "Damage Resistance: Cold"
+      ]
+    },
+    {
+      "name": "Elven Lineage: Drow",
+      "description": "",
+      "parentSpecies": "Elf",
+      "traits": [
+        "Darkvision (120 ft.)",
+        "Dancing Lights",
+        "Faerie Fire",
+        "Darkness"
+      ]
+    },
+    {
+      "name": "Elven Lineage: High Elf",
+      "description": "",
+      "parentSpecies": "Elf",
+      "traits": [
+        "High Elf: Cantrip Versatility",
+        "Detect Magic",
+        "Misty Step"
+      ]
+    },
+    {
+      "name": "Elven Lineage: Wood Elf",
+      "description": "",
+      "parentSpecies": "Elf",
+      "traits": [
+        "Wood Elf: Movement Speed Increase",
+        "Longstrider",
+        "Pass without Trace"
+      ]
+    },
+    {
+      "name": "Gnomish Lineage: Forest Gnome",
+      "description": "",
+      "parentSpecies": "Gnome",
+      "traits": [
+        "Gnomish Lineage: Forest Gnome",
+        "Minor Illusion"
+      ]
+    },
+    {
+      "name": "Gnomish Lineage: Rock Gnome",
+      "description": "",
+      "parentSpecies": "Gnome",
+      "traits": [
+        "Gnomish Lineage: Rock Gnome",
+        "Mending"
+      ]
+    },
+    {
+      "name": "Giant Ancestry: Cloud's Jaunt",
+      "description": "",
+      "parentSpecies": "Goliath",
+      "traits": [
+        "Giant Ancestry: Cloud's Jaunt"
+      ]
+    },
+    {
+      "name": "Giant Ancestry: Fire's Burn",
+      "description": "",
+      "parentSpecies": "Goliath",
+      "traits": [
+        "Giant Ancestry: Fire's Burn"
+      ]
+    },
+    {
+      "name": "Giant Ancestry: Frost's Chill",
+      "description": "",
+      "parentSpecies": "Goliath",
+      "traits": [
+        "Giant Ancestry: Frost's Chill"
+      ]
+    },
+    {
+      "name": "Giant Ancestry: Hill's Tumble",
+      "description": "",
+      "parentSpecies": "Goliath",
+      "traits": [
+        "Giant Ancestry: Hill's Tumble"
+      ]
+    },
+    {
+      "name": "Giant Ancestry: Stone's Endurance",
+      "description": "",
+      "parentSpecies": "Goliath",
+      "traits": [
+        "Giant Ancestry: Stone's Endurance"
+      ]
+    },
+    {
+      "name": "Giant Ancestry: Storm's Thunder",
+      "description": "",
+      "parentSpecies": "Goliath",
+      "traits": [
+        "Giant Ancestry: Storm's Thunder"
+      ]
+    },
+    {
+      "name": "Fiendish Legacy: Abyssal",
+      "description": "",
+      "parentSpecies": "Tiefling",
+      "traits": [
+        "Damage Resistance: Poison",
+        "Poison Spray",
+        "Ray of Sickness",
+        "Hold Person"
+      ]
+    },
+    {
+      "name": "Fiendish Legacy: Chthonic",
+      "description": "",
+      "parentSpecies": "Tiefling",
+      "traits": [
+        "Damage Resistance: Necrotic",
+        "Chill Touch",
+        "False Life",
+        "Ray of Enfeeblement"
+      ]
+    },
+    {
+      "name": "Fiendish Legacy: Infernal",
+      "description": "",
+      "parentSpecies": "Tiefling",
+      "traits": [
+        "Damage Resistance: Fire",
+        "Fire Bolt",
+        "Hellish Rebuke",
+        "Darkness"
+      ]
+    }
+  ]
+}

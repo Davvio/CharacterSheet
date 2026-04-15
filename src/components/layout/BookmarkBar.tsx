@@ -7,6 +7,7 @@ import {
   Backpack as InventoryIcon,
   Star as FeaturesIcon,
   Notes as NotesIcon,
+  MenuBook as CompendiumIcon,
 } from '@mui/icons-material';
 import type { ReactElement } from 'react';
 
@@ -24,6 +25,7 @@ export const SECTIONS: SectionDef[] = [
   { id: 'inventory', label: 'Inventory', icon: <InventoryIcon /> },
   { id: 'features', label: 'Features', icon: <FeaturesIcon /> },
   { id: 'notes', label: 'Notes', icon: <NotesIcon /> },
+  { id: 'compendium', label: 'Compendium', icon: <CompendiumIcon /> },
 ];
 
 interface BookmarkBarProps {
