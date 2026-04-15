@@ -1,0 +1,50 @@
+{
+  "Barbarian": {
+    "prerequisites": "Strength 13+",
+    "proficiencies_gained": "Shields, Simple Weapons, Martial Weapons"
+  },
+  "Bard": {
+    "prerequisites": "Charisma 13+",
+    "proficiencies_gained": "Light Armor, one Skill, one Musical Instrument"
+  },
+  "Cleric": {
+    "prerequisites": "Wisdom 13+",
+    "proficiencies_gained": "Light Armor, Medium Armor, Shields"
+  },
+  "Druid": {
+    "prerequisites": "Wisdom 13+",
+    "proficiencies_gained": "Light Armor, Medium Armor, Shields"
+  },
+  "Fighter": {
+    "prerequisites": "Strength 13+ or Dexterity 13+",
+    "proficiencies_gained": "Light Armor, Medium Armor, Shields, Simple Weapons, Martial Weapons"
+  },
+  "Monk": {
+    "prerequisites": "Dexterity 13+ and Wisdom 13+",
+    "proficiencies_gained": "Simple Weapons, Martial Weapons (Light)"
+  },
+  "Paladin": {
+    "prerequisites": "Strength 13+ and Charisma 13+",
+    "proficiencies_gained": "Light Armor, Medium Armor, Shields, Simple Weapons, Martial Weapons"
+  },
+  "Ranger": {
+    "prerequisites": "Dexterity 13+ and Wisdom 13+",
+    "proficiencies_gained": "Light Armor, Medium Armor, Shields, Simple Weapons, Martial Weapons, one Skill"
+  },
+  "Rogue": {
+    "prerequisites": "Dexterity 13+",
+    "proficiencies_gained": "Light Armor, one Skill, Thieves' Tools"
+  },
+  "Sorcerer": {
+    "prerequisites": "Charisma 13+",
+    "proficiencies_gained": "None"
+  },
+  "Warlock": {
+    "prerequisites": "Charisma 13+",
+    "proficiencies_gained": "Light Armor, Simple Weapons"
+  },
+  "Wizard": {
+    "prerequisites": "Intelligence 13+",
+    "proficiencies_gained": "None"
+  }
+}

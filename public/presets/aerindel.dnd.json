@@ -1,0 +1,164 @@
+{
+  "version": "1.0",
+  "exportedAt": "2026-03-27T00:00:00.000Z",
+  "character": {
+    "id": "aerindel-import",
+    "identity": {
+      "name": "Aerindel",
+      "level": 1,
+      "species": "Half-Elf",
+      "class": "Wizard",
+      "subclass": "Divination",
+      "background": "Charlatan",
+      "origin": "",
+      "alignment": "",
+      "appearance": "Pointed ears, fine features, worn purple cloak, crystal ball. Speaks with measured, solemn tone. Called 'L'Occhio di Mezzanotte' (The Midnight Eye).",
+      "image": null,
+      "personality": {
+        "traits": "Parla sempre con tono misurato e solenne. Non ride alle proprie battute perch\u00e9 non sa di farne. Chiama le sue tecniche da truffatore \"metodi esoterici consolidati\".",
+        "ideal": "La verit\u00e0 esiste. Non importa se la trovi con la magia, con la logica o con il bluff \u2014 purch\u00e9 la trovi. I risultati giustificano il metodo.",
+        "bond": "Il Registro delle Profezie \u2014 un taccuino scritto in un codice cifrato illeggibile anche per lui. Non se ne separa mai.",
+        "flaw": "Non sa ammettere di non sapere qualcosa. Quando una visione \u00e8 confusa, improvvisa \u2014 e si convince che l'improvvisazione sia corretta. Spesso lo \u00e8. Non sempre."
+      },
+      "backstory": [
+        {
+          "id": "bs-1",
+          "title": "I Bassifondi \u2014 Le Origini",
+          "content": "C'\u00e8 una citt\u00e0 portuale di cui Aerindel non dice mai il nome. Non per nostalgia n\u00e9 per vergogna, ma per abitudine: i nomi sono informazioni, e le informazioni si custodiscono. \u00c8 cresciuto l\u00ec, in mezzo a quella fascia di umanit\u00e0 che esiste tra i moli e i vicoli del mercato, troppo elfo per integrarsi con gli umani e troppo umano per essere riconosciuto dagli elfi. Una non-appartenenza che, col tempo, impar\u00f2 a trasformare in strumento.\n\nAveva imparato presto \u2014 forse troppo presto \u2014 che le persone vedono quello che vogliono vedere. Un orecchio appena appuntito in un viso giovane e dai tratti fini poteva diventare saggezza ancestrale con il giusto mantello addosso. La voce giusta, il gesto giusto, la pausa giusta prima di rispondere \u2014 e la gente smetteva di chiedersi chi fosse, iniziando invece a chiedersi quanto costasse parlare con lui.\n\nNon rubava, teneva a precisare a s\u00e9 stesso. Non esattamente. Vendeva conforto, che \u00e8 una merce reale quanto il pane. E il conforto, scopr\u00ec, si pu\u00f2 confezionare benissimo senza ingredienti."
+        },
+        {
+          "id": "bs-2",
+          "title": "La Nascita del Veggente",
+          "content": "A diciassette anni compr\u00f2 una sfera di vetro soffiato da un rigattiere ubriaco \u2014 quattro soldi, di quelli che sudano \u2014 la avvolse in un panno di velluto viola recuperato da un telo da palcoscenico smontato, e si invent\u00f2 il nome. L'Occhio di Mezzanotte. Gli era sembrato sufficientemente ridicolo da essere credibile.\n\nIl mantello venne dopo, cucito da lui stesso con ago e filo rubati, da un tessuto cos\u00ec consunto che in certi punti si vedeva la luce attraverso. Lo tenne comunque. Scopr\u00ec che la gente non guardava il tessuto \u2014 guardava il portamento. E il portamento, Aerindel, lo sapeva gestire.\n\nLa sua tecnica non aveva nulla di magico. Leggeva le persone: mani callose contro mani morbide, scarpe consumate sul tacco sinistro contro quelle consumate sul destro, il modo in cui qualcuno guardava le proprie dita quando si citava un nome. Non leggeva il futuro \u2014 leggeva il presente, con tanta attenzione che sembrava preveggenza. Un certo tipo di intelligenza applicata alla recita, nient'altro.\n\nPer anni funzion\u00f2. Piccoli mercati, fiere stagionali, quartieri ricchi dove le vedove pagavano bene per sentire che il marito defunto era in pace. Aerindel era puntuale, professionale, e si spostava prima che qualcuno iniziasse a fare domande scomode."
+        },
+        {
+          "id": "bs-3",
+          "title": "La Notte della Contessa Velmira",
+          "content": "Il caso della Contessa Velmira Ashcroft sembrava ordinario. Una vedova benestante, convinta che il marito defunto le stesse inviando messaggi dall'aldil\u00e0 \u2014 lo schema classico, quasi noioso. Tre sedute pianificate, parcella generosa, sparire con discrezione. Aerindel aveva gi\u00e0 scritto i messaggi del \"defunto\" sul suo taccuino prima ancora di conoscere il nome del marito.\n\nLa seconda seduta si svolse regolarmente per i primi venti minuti. Candele, incenso, la voce abbassata di mezzo tono, la sfera di vetro tenuta tra le dita con quella seriet\u00e0 studiata che aveva perfezionato in anni di esercizio. E poi, mentre stava improvvisando il terzo messaggio \u2014 qualcosa sul giardino di rose, classico, affidabile \u2014 si ferm\u00f2.\n\nNon lo decise. Accadde. Vide qualcosa: non un sogno, non un'immagine sfocata come aveva letto nei romanzi d'avventura, ma qualcosa di nitido come un ricordo proprio. Il marito non era morto di malattia. Era stato avvelenato. E l'assassino era nella stanza in quel momento, seduto al tavolo, a sorseggiare il t\u00e8 della Contessa con l'aria di chi aspetta che finisca uno spettacolo di second'ordine.\n\nDisse quello che aveva visto. Parola per parola, con la stessa voce solenne che usava per le bugie. Il maggiordomo \u2014 perch\u00e9 era lui \u2014 sbianc\u00f2 in un modo che Aerindel non aveva mai visto fare a nessuno prima. Poi si alz\u00f2, rovesci\u00f2 la sedia, e tent\u00f2 di raggiungere la porta.\n\nNon ci arriv\u00f2. Tra i presenti c'erano due guardie della Contessa che lo bloccarono. Aerindel rimase seduto, con le mani appoggiate sul tavolo e un'espressione di assoluta, glaciale compostezza, come se avesse pianificato tutto dall'inizio. Dentro di s\u00e9, il panico era di proporzioni storiche."
+        },
+        {
+          "id": "bs-4",
+          "title": "Il MID \u2014 L'Arresto e il Patto",
+          "content": "Lo presero fuori dalla villa, mentre contava i soldi dell'anticipo con la soddisfazione tranquilla di chi ha svolto bene il proprio lavoro. Due agenti del Dipartimento di Inquisizione Magica di Rigardeen \u2014 in borghese, presenti tra gli ospiti della seduta per un'indagine parallela su una serie di morti sospette collegate alla famiglia Ashcroft \u2014 si materializzarono ai suoi fianchi con la silenziosa efficienza di chi lo fa spesso.\n\nLe accuse erano lunghe quanto un contratto notarile: esercizio illegale di arti divinatorie senza licenza, frode sistematica ai danni di privati cittadini, impersonificazione di praticante magico certificato, e alcune voci accessorie che sembravano aggiunte per principio. Aerindel le ascolt\u00f2 con attenzione, annu\u00ec lentamente, e disse che comprendeva la confusione burocratica.\n\nL'interrogatorio dur\u00f2 quasi tre ore. Aerindel mantenne il tono di qualcuno che sta spiegando pazientemente un malinteso tecnico a dei colleghi meno specializzati. Quando gli fu chiesto di descrivere le sue tecniche divinatorie, rispose con dodici minuti di terminologia pseudo-accademica inventata sul momento. Gli agenti smisero di prendere appunti a met\u00e0.\n\nIl Direttore del MID arriv\u00f2 alla fine. Un uomo che aveva l'aria di qualcuno che ne aveva viste abbastanza da non sorprendersi pi\u00f9 di nulla \u2014 ma che comunque, in quel momento, sembrava incuriosito. Mise sul tavolo il fascicolo dell'indagine Ashcroft, indic\u00f2 il punto in cui si erano fermati tre settimane prima, e disse senza preamboli: \"Hai risolto questo in venti minuti. Le accuse spariscono se lavori per noi.\"\n\nAerindel si prese una pausa \u2014 quattro secondi esatti, calcolati \u2014 poi disse che avrebbe valutato se il dipartimento fosse all'altezza delle sue capacit\u00e0. Il Direttore firm\u00f2 i documenti senza battere ciglio. Fu la risposta che si aspettava."
+        },
+        {
+          "id": "bs-5",
+          "title": "Il Fascicolo nel Cassetto \u2014 Quello che Aerindel Non Sa",
+          "content": "Il MID ha controllato ogni precedente. Impiegarono meno di una settimana per ricostruire l'intera carriera: i nomi falsi nelle citt\u00e0 portuali, le sedute spiritiche nelle case di campagna, le fiere dove L'Occhio di Mezzanotte compariva e spariva con la stessa discrezione di un'eclissi. Il fascicolo \u00e8 spesso tre dita e preciso come un atto notarile.\n\nIl Direttore ha scelto deliberatamente di non dirglielo. La logica \u00e8 semplice: un agente che crede di aver ingannato il proprio datore di lavoro \u00e8 un agente che lavora con la costante, silenziosa tensione di chi sa di avere qualcosa da dimostrare. E quella tensione, in un investigatore, vale oro.\n\nIl fascicolo \u00e8 in un cassetto chiuso a chiave nell'ufficio del Direttore, terzo piano del palazzo MID di Rigardeen. C'\u00e8 un appunto scritto a mano sul frontespizio: \"Tenere d'occhio. Non informare. Asset inusuale \u2014 usare con criterio. \u2014 D.\" Per ora il cassetto rimane chiuso. Ma i cassetti, prima o poi, si aprono."
+        },
+        {
+          "id": "bs-6",
+          "title": "Rigardeen \u2014 La Citt\u00e0 Volante",
+          "content": "Aerindel \u00e8 arrivato a Rigardeen da pochi giorni. Non lo ha detto a nessuno, ma la citt\u00e0 lo intimorisce profondamente \u2014 la capitale di una magocrazia che si vanta di essere il polo magico pi\u00f9 avanzato del continente, con un'Accademia che forma maghi veri, con anni di studio, esami, certificazioni. E lui \u00e8 un truffatore con un mantello di seconda mano e un taccuino illeggibile.\n\nReagisce a questa consapevolezza nel solo modo che conosce: diventando pi\u00f9 formale, pi\u00f9 distaccato, pi\u00f9 lui di quanto non sia mai stato. Ha gi\u00e0 corretto due colleghi del MID sulla pronuncia di termini che si \u00e8 inventato quel mattino stesso. Nessuno dei due ha protestato.\n\nC'\u00e8 una domanda che gli ronza in testa da quella notte a casa Ashcroft, una domanda che non ha ancora trovato il modo di formulare correttamente nemmeno a s\u00e9 stesso: la magia gli \u00e8 arrivata perch\u00e9 ha finto cos\u00ec a lungo da convincere qualche entit\u00e0 ignota, oppure ce l'aveva sempre, e tutta la sua carriera da ciarlatano era semplicemente il modo istintivo e inconsapevole con cui la usava senza saperlo? Non lo sa. E non sa a chi chiedere, perch\u00e9 rispondere vorrebbe dire ammettere che c'\u00e8 qualcosa che non sa \u2014 e questa \u00e8 la cosa che Aerindel fa peggio di tutte."
+        }
+      ]
+    },
+    "abilityScores": {
+      "str": 8,
+      "dex": 14,
+      "con": 10,
+      "int": 16,
+      "wis": 13,
+      "cha": 16
+    },
+    "abilityOverrides": {
+      "str": {"isOverridden": false, "overrideValue": 0},
+      "dex": {"isOverridden": false, "overrideValue": 0},
+      "con": {"isOverridden": false, "overrideValue": 0},
+      "int": {"isOverridden": false, "overrideValue": 0},
+      "wis": {"isOverridden": false, "overrideValue": 0},
+      "cha": {"isOverridden": false, "overrideValue": 0}
+    },
+    "proficiencyBonusOverride": {"isOverridden": false, "overrideValue": 0},
+    "combat": {
+      "maxHp": 6,
+      "maxHpOverride": {"isOverridden": false, "overrideValue": 0},
+      "currentHp": 6,
+      "tempHp": 0,
+      "speed": 30,
+      "speedOverride": {"isOverridden": false, "overrideValue": 0},
+      "acOverride": {"isOverridden": true, "overrideValue": 13},
+      "initiativeOverride": {"isOverridden": false, "overrideValue": 0},
+      "deathSaves": {"successes": 0, "failures": 0},
+      "hitDice": {"total": 1, "used": 0, "dieType": "d6"},
+      "conditions": []
+    },
+    "skills": [
+      {"name": "Acrobatics", "ability": "dex", "isProficient": true, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Animal Handling", "ability": "wis", "isProficient": false, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Arcana", "ability": "int", "isProficient": true, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Athletics", "ability": "str", "isProficient": false, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Deception", "ability": "cha", "isProficient": true, "isExpertise": true, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "History", "ability": "int", "isProficient": true, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Insight", "ability": "wis", "isProficient": true, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Intimidation", "ability": "cha", "isProficient": false, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Investigation", "ability": "int", "isProficient": true, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Medicine", "ability": "wis", "isProficient": false, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Nature", "ability": "int", "isProficient": false, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Perception", "ability": "wis", "isProficient": true, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Performance", "ability": "cha", "isProficient": false, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Persuasion", "ability": "cha", "isProficient": true, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Religion", "ability": "int", "isProficient": false, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Sleight of Hand", "ability": "dex", "isProficient": false, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Stealth", "ability": "dex", "isProficient": true, "isExpertise": true, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"name": "Survival", "ability": "wis", "isProficient": false, "isExpertise": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}}
+    ],
+    "savingThrows": [
+      {"ability": "str", "isProficient": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"ability": "dex", "isProficient": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"ability": "con", "isProficient": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"ability": "int", "isProficient": true, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"ability": "wis", "isProficient": true, "overrideBonus": {"isOverridden": false, "overrideValue": 0}},
+      {"ability": "cha", "isProficient": false, "overrideBonus": {"isOverridden": false, "overrideValue": 0}}
+    ],
+    "spells": {
+      "spellSlots": [
+        {"level": 1, "max": 2, "used": 0}
+      ],
+      "knownSpells": [
+        {"id": "sp-1", "name": "Magic Missile", "level": 1, "school": "Evocation", "castingTime": "1 action", "range": "120 ft", "duration": "Instantaneous", "description": "3 darts that always hit. 1d4+1 force damage each. No attack roll required.", "source": "Wizard"},
+        {"id": "sp-2", "name": "Detect Magic", "level": 1, "school": "Divination", "castingTime": "1 action (Ritual)", "range": "Self (30 ft)", "duration": "10 minutes (Concentration)", "description": "Sense magic within 30 ft. Reveals auras and schools. Can be cast as ritual (no slot).", "source": "Wizard"},
+        {"id": "sp-3", "name": "Identify", "level": 1, "school": "Divination", "castingTime": "1 minute (Ritual)", "range": "Touch", "duration": "Instantaneous", "description": "Reveals all magical properties of an item. Requires 100gp pearl component. Ritual castable.", "source": "Wizard"},
+        {"id": "sp-4", "name": "Disguise Self", "level": 1, "school": "Illusion", "castingTime": "1 action", "range": "Self", "duration": "1 hour", "description": "Change your physical appearance for 1 hour. The charlatan's old trick, now real magic.", "source": "Wizard"},
+        {"id": "sp-5", "name": "Comprehend Languages", "level": 1, "school": "Divination", "castingTime": "1 action (Ritual)", "range": "Self", "duration": "1 hour", "description": "Understand any spoken or written language for 1 hour. Ritual castable.", "source": "Wizard"},
+        {"id": "sp-6", "name": "Sleep", "level": 1, "school": "Enchantment", "castingTime": "1 action", "range": "90 ft", "duration": "1 minute", "description": "5d8 HP worth of creatures fall asleep, starting from lowest HP. No saving throw.", "source": "Wizard"},
+        {"id": "sp-7", "name": "Find Familiar", "level": 1, "school": "Conjuration", "castingTime": "1 hour (Ritual)", "range": "10 ft", "duration": "Permanent", "description": "Summon a familiar (black cat). Can scout, deliver touch spells, share senses.", "source": "Wizard"},
+        {"id": "sp-8", "name": "Detect Thoughts", "level": 2, "school": "Divination", "castingTime": "1 action", "range": "Self", "duration": "1 minute (Concentration)", "description": "Read surface thoughts within 30 ft. Can probe deeper (target gets WIS save). Unlocked at level 3.", "source": "Wizard"},
+        {"id": "sp-9", "name": "Darkness", "level": 2, "school": "Evocation", "castingTime": "1 action", "range": "60 ft", "duration": "10 minutes (Concentration)", "description": "Creates magical darkness in a 15 ft sphere. No natural or sub-3rd level magical light penetrates.", "source": "Wizard"}
+      ],
+      "preparedSpellIds": ["sp-1", "sp-2", "sp-3", "sp-4", "sp-5", "sp-6", "sp-7"],
+      "cantrips": [
+        {"id": "ct-1", "name": "Message", "level": 0, "school": "Transmutation", "castingTime": "1 action", "range": "120 ft", "duration": "1 round", "description": "Whisper to a creature within 120 ft. Only they hear it. They can whisper back.", "source": "Wizard"},
+        {"id": "ct-2", "name": "Minor Illusion", "level": 0, "school": "Illusion", "castingTime": "1 action", "range": "30 ft", "duration": "1 minute", "description": "Create a sound or image within 30 ft. Used to be the core of the charlatan show.", "source": "Wizard"},
+        {"id": "ct-3", "name": "Prestidigitation", "level": 0, "school": "Transmutation", "castingTime": "1 action", "range": "10 ft", "duration": "1 hour", "description": "Minor magical tricks: light, clean, create smells/sounds, warm/cool objects.", "source": "Wizard"}
+      ],
+      "spellcastingAbility": "int"
+    },
+    "inventory": [
+      {"id": "eq-1", "name": "Crystal Ball (Arcane Focus)", "quantity": 1, "weight": 1, "equipped": true, "description": "Ex glass ball from a junk dealer. Now a real arcane focus.", "type": "gear"},
+      {"id": "eq-2", "name": "Spellbook", "quantity": 1, "weight": 3, "equipped": false, "description": "Annotated in personal cipher", "type": "gear"},
+      {"id": "eq-3", "name": "Registro delle Profezie", "quantity": 1, "weight": 0.5, "equipped": false, "description": "Encrypted notebook, illegible even to him. Never separated from it.", "type": "gear"},
+      {"id": "eq-4", "name": "Dagger", "quantity": 2, "weight": 1, "equipped": false, "description": "Melee/thrown weapon. 1d4 piercing, finesse, light, thrown (20/60)", "type": "weapon"},
+      {"id": "eq-5", "name": "Purple Cloak", "quantity": 1, "weight": 1, "equipped": true, "description": "Second-hand, strategically worn. The people don't look at the fabric, they look at the bearing.", "type": "gear"},
+      {"id": "eq-6", "name": "False Identity Documents", "quantity": 1, "weight": 0, "equipped": false, "description": "'L'Occhio di Mezzanotte' - complete identity with documents and references", "type": "gear"},
+      {"id": "eq-7", "name": "Disguise Kit", "quantity": 1, "weight": 3, "equipped": false, "description": "Charlatan background", "type": "gear"},
+      {"id": "eq-8", "name": "Forgery Set", "quantity": 1, "weight": 5, "equipped": false, "description": "Charlatan background", "type": "gear"},
+      {"id": "eq-9", "name": "Candles & Incense", "quantity": 10, "weight": 0.5, "equipped": false, "description": "For divination sessions", "type": "consumable"},
+      {"id": "eq-10", "name": "Tarot Deck", "quantity": 1, "weight": 0.5, "equipped": false, "description": "78 hand-illustrated cards", "type": "gear"},
+      {"id": "eq-11", "name": "MID Badge - Rigardeen", "quantity": 1, "weight": 0, "equipped": false, "description": "Probationary Agent - Occult Division", "type": "gear"}
+    ],
+    "currency": {"gp": 15, "sp": 8, "cp": 3},
+    "features": [
+      {"id": "ft-1", "name": "Darkvision (60 ft)", "source": "species", "description": "See in dim light as bright light, darkness as dim light, within 60 ft.", "usesMax": null, "usesRemaining": null, "rechargeOn": null},
+      {"id": "ft-2", "name": "Fey Ancestry", "source": "species", "description": "Advantage on saves vs being charmed. Immune to magical sleep.", "usesMax": null, "usesRemaining": null, "rechargeOn": null},
+      {"id": "ft-3", "name": "Arcane Recovery", "source": "class", "description": "Once per short rest: recover spell slots with combined level equal to half wizard level (rounded up). At level 1: recover 1 first-level slot.", "usesMax": 1, "usesRemaining": 1, "rechargeOn": "short"},
+      {"id": "ft-4", "name": "Spellbook", "source": "class", "description": "Prepare INT mod + wizard level = 4 spells per day. Can learn spells from scrolls and other spellbooks.", "usesMax": null, "usesRemaining": null, "rechargeOn": null},
+      {"id": "ft-5", "name": "False Identity", "source": "background", "description": "'L'Occhio di Mezzanotte' - complete false identity with documentation and references across multiple cities.", "usesMax": null, "usesRemaining": null, "rechargeOn": null},
+      {"id": "ft-6", "name": "Expertise (Deception, Stealth)", "source": "background", "description": "Double proficiency bonus on Deception and Stealth checks.", "usesMax": null, "usesRemaining": null, "rechargeOn": null},
+      {"id": "ft-7", "name": "Portent (Diviner Lv.2)", "source": "class", "description": "Unlocks at Level 2: Roll 2d20 after each long rest. Replace any attack roll, saving throw, or ability check (yours or a creature you can see) with one of these portent dice.", "usesMax": 2, "usesRemaining": 2, "rechargeOn": "long"}
+    ],
+    "notes": [
+      {"id": "note-1", "title": "Session Notes", "content": ""}
+    ]
+  }
+}

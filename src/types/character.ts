@@ -5,6 +5,19 @@ export interface Override {
   overrideValue: number;
 }
 
+export interface PersonalityTraits {
+  traits: string;
+  ideal: string;
+  bond: string;
+  flaw: string;
+}
+
+export interface BackstorySection {
+  id: string;
+  title: string;
+  content: string;
+}
+
 export interface CharacterIdentity {
   name: string;
   level: number;
@@ -16,6 +29,8 @@ export interface CharacterIdentity {
   alignment: string;
   appearance: string;
   image: string | null;
+  personality?: PersonalityTraits;
+  backstory?: BackstorySection[];
 }
 
 export type AbilityScores = Record<AbilityName, number>;
@@ -44,6 +59,7 @@ export interface CombatState {
   initiativeOverride: Override;
   deathSaves: DeathSaves;
   hitDice: HitDice;
+  conditions: string[];
 }
 
 export interface Skill {
@@ -126,6 +142,12 @@ export interface SavedPanel {
   height: number;
 }
 
+export interface Currency {
+  gp: number;
+  sp: number;
+  cp: number;
+}
+
 export interface Character {
   id: string;
   identity: CharacterIdentity;
@@ -137,6 +159,7 @@ export interface Character {
   savingThrows: SavingThrow[];
   spells: SpellsState;
   inventory: InventoryItem[];
+  currency?: Currency;
   features: Feature[];
   notes: Note[];
   savedLayout?: SavedPanel[];

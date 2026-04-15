@@ -9,6 +9,7 @@ import { useAppStore } from '../../store/store';
 import { getCarryingCapacity, getTotalWeight } from '../../utils/calculations';
 import type { ItemType } from '../../types/character';
 import { generateId } from '../../utils/defaults';
+import { useConfirmDelete } from '../../hooks/useConfirmDelete';
 
 export default function InventorySection() {
   const character = useAppStore((s) => { const id = s.activeCharacterId; return id ? s.characters[id] : null; });
@@ -19,8 +20,12 @@ export default function InventorySection() {
   const [addDialogOpen, setAddDialogOpen] = useState(false);
   const [newItem, setNewItem] = useState({ name: '', quantity: 1, weight: 0, type: 'gear' as ItemType, description: '' });
 
+  const setCurrency = useAppStore((s) => s.setCurrency);
+  const { requestDelete, ConfirmDialog } = useConfirmDelete(removeItem);
+
   if (!character) return null;
-  const { inventory, abilityScores } = character;
+  const { inventory, abilityScores, currency } = character;
+  const { gp = 0, sp = 0, cp = 0 } = currency || {};
   const totalWeight = getTotalWeight(inventory);
   const capacity = getCarryingCapacity(abilityScores.str);
 
@@ -32,13 +37,29 @@ export default function InventorySection() {
 
   return (
     <Box>
+      {/* Currency row */}
+      <Box sx={{ display: 'flex', gap: 1, mb: 1.5 }}>
+        {([['GP', 'gp', gp, '#d4a017'], ['SP', 'sp', sp, '#a0a0a0'], ['CP', 'cp', cp, '#b87333']] as const).map(([label, key, val, color]) => (
+          <Box key={key} sx={{ display: 'flex', alignItems: 'center', gap: 0.5, bgcolor: 'action.hover', borderRadius: 1, px: 1, py: 0.25 }}>
+            <Typography variant="caption" sx={{ fontSize: 10, fontWeight: 700, color, letterSpacing: 1 }}>{label}</Typography>
+            <input
+              type="number"
+              value={val}
+              onChange={(e) => setCurrency({ [key]: Math.max(0, Number(e.target.value) || 0) })}
+              min={0}
+              style={{ width: 44, border: 'none', background: 'transparent', color: 'inherit', fontFamily: 'inherit', fontSize: 14, fontWeight: 600, textAlign: 'center', outline: 'none' }}
+            />
+          </Box>
+        ))}
+      </Box>
+
       <Box sx={{ display: 'flex', justifyContent: 'space-between', mb: 1 }}>
         <Typography variant="body2" color="text.secondary">Weight: {totalWeight.toFixed(1)} / {capacity} lb</Typography>
         <Button size="small" startIcon={<AddIcon />} onClick={() => setAddDialogOpen(true)}>Add</Button>
       </Box>
       <List dense disablePadding>
         {inventory.map((item) => (
-          <ListItem key={item.id} disableGutters secondaryAction={<IconButton size="small" onClick={() => removeItem(item.id)}><DeleteIcon fontSize="small" /></IconButton>}>
+          <ListItem key={item.id} disableGutters secondaryAction={<IconButton size="small" onClick={() => requestDelete(item.id)}><DeleteIcon fontSize="small" /></IconButton>}>
             {['weapon', 'armor', 'shield'].includes(item.type) && (
               <Checkbox size="small" checked={item.equipped} onChange={() => toggleEquipped(item.id)} title="Equipped" sx={{ p: 0.25, mr: 1 }} />
             )}
@@ -68,6 +89,7 @@ export default function InventorySection() {
           <Button onClick={handleAdd} variant="contained" disabled={!newItem.name}>Add</Button>
         </DialogActions>
       </Dialog>
+      {ConfirmDialog}
     </Box>
   );
 }

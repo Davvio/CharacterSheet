@@ -15,6 +15,8 @@ export interface CombatActions {
   resetDeathSaves: () => void;
   useHitDie: () => void;
   setHitDice: (total: number, dieType: string) => void;
+  addCondition: (condition: string) => void;
+  removeCondition: (condition: string) => void;
 }
 
 export const createCombatSlice: StateCreator<AppState, [], [], CombatActions> = (set, get) => ({
@@ -103,6 +105,19 @@ export const createCombatSlice: StateCreator<AppState, [], [], CombatActions> = 
   setHitDice: (total, dieType) => {
     updateActiveCharacter(set, get, (char) => ({
       combat: { ...char.combat, hitDice: { ...char.combat.hitDice, total, dieType } },
+    }));
+  },
+
+  addCondition: (condition) => {
+    updateActiveCharacter(set, get, (char) => {
+      if (char.combat.conditions?.includes(condition)) return {};
+      return { combat: { ...char.combat, conditions: [...(char.combat.conditions || []), condition] } };
+    });
+  },
+
+  removeCondition: (condition) => {
+    updateActiveCharacter(set, get, (char) => ({
+      combat: { ...char.combat, conditions: (char.combat.conditions || []).filter((c) => c !== condition) },
     }));
   },
 });

@@ -41,6 +41,7 @@ export const createRestSlice: StateCreator<AppState, [], [], RestActions> = (set
           tempHp: 0,
           deathSaves: { successes: 0, failures: 0 },
           hitDice: { ...hd, used: newUsed },
+          conditions: [],
         },
         spells: {
           ...char.spells,

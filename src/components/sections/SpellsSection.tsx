@@ -4,11 +4,12 @@ import {
   FormControl, InputLabel, Dialog, DialogTitle, DialogContent, DialogActions, Grid,
 } from '@mui/material';
 import { Delete as DeleteIcon, Add as AddIcon } from '@mui/icons-material';
-import { useState } from 'react';
+import { useState, useCallback } from 'react';
 import { useAppStore } from '../../store/store';
 import { getSpellSaveDC, getSpellAttackBonus } from '../../utils/calculations';
 import type { Spell, AbilityName } from '../../types/character';
 import { generateId } from '../../utils/defaults';
+import { useConfirmDelete } from '../../hooks/useConfirmDelete';
 
 export default function SpellsSection() {
   const character = useAppStore((s) => { const id = s.activeCharacterId; return id ? s.characters[id] : null; });
@@ -22,6 +23,13 @@ export default function SpellsSection() {
 
   const [addDialogOpen, setAddDialogOpen] = useState(false);
   const [newSpell, setNewSpell] = useState({ name: '', level: 0, school: '', description: '' });
+
+  const handleDeleteSpell = useCallback((id: string) => {
+    // Try cantrip first, then known spell
+    removeCantrip(id);
+    removeKnownSpell(id);
+  }, [removeCantrip, removeKnownSpell]);
+  const { requestDelete, ConfirmDialog } = useConfirmDelete(handleDeleteSpell);
 
   if (!character) return null;
   const { spells, abilityScores, identity } = character;
@@ -59,7 +67,7 @@ export default function SpellsSection() {
       <Typography variant="subtitle2">Cantrips ({spells.cantrips.length})</Typography>
       <List dense disablePadding>
         {spells.cantrips.map((spell) => (
-          <ListItem key={spell.id} disableGutters secondaryAction={<IconButton size="small" onClick={() => removeCantrip(spell.id)}><DeleteIcon fontSize="small" /></IconButton>}>
+          <ListItem key={spell.id} disableGutters secondaryAction={<IconButton size="small" onClick={() => requestDelete(spell.id)}><DeleteIcon fontSize="small" /></IconButton>}>
             <ListItemText primary={spell.name} secondary={spell.school} />
           </ListItem>
         ))}
@@ -71,7 +79,7 @@ export default function SpellsSection() {
       </Box>
       <List dense disablePadding>
         {spells.knownSpells.map((spell) => (
-          <ListItem key={spell.id} disableGutters secondaryAction={<IconButton size="small" onClick={() => removeKnownSpell(spell.id)}><DeleteIcon fontSize="small" /></IconButton>}>
+          <ListItem key={spell.id} disableGutters secondaryAction={<IconButton size="small" onClick={() => requestDelete(spell.id)}><DeleteIcon fontSize="small" /></IconButton>}>
             <Checkbox size="small" checked={spells.preparedSpellIds.includes(spell.id)} onChange={() => togglePreparedSpell(spell.id)} title="Prepared" sx={{ p: 0.25, mr: 1 }} />
             <ListItemText primary={`${spell.name} (Lv${spell.level})`} secondary={spell.school} />
           </ListItem>
@@ -93,6 +101,7 @@ export default function SpellsSection() {
           <Button onClick={handleAddSpell} variant="contained" disabled={!newSpell.name}>Add</Button>
         </DialogActions>
       </Dialog>
+      {ConfirmDialog}
     </Box>
   );
 }

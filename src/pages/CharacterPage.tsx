@@ -14,6 +14,7 @@ import SpellsSection from '../components/sections/SpellsSection';
 import InventorySection from '../components/sections/InventorySection';
 import FeaturesSection from '../components/sections/FeaturesSection';
 import NotesSection from '../components/sections/NotesSection';
+import CompendiumSection from '../components/sections/CompendiumSection';
 import RestDialog from '../components/shared/RestDialog';
 import ShareDialog from '../components/sharing/ShareDialog';
 
@@ -26,6 +27,7 @@ const sectionContentMap: Record<string, ReactNode> = {
   inventory: <InventorySection />,
   features: <FeaturesSection />,
   notes: <NotesSection />,
+  compendium: <CompendiumSection />,
   stats: <CharacterTopBar />,
 };
 
